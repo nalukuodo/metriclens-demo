@@ -1,0 +1,40 @@
+{
+  "target_date": "2025-12-31",
+  "scenario_label": "历史行情 · 假设公告，仅用于流程演示",
+  "defaults": {
+    "profile": "DIVIDEND_ANCHOR",
+    "holdings": [
+      "000001",
+      "601398",
+      "603179"
+    ],
+    "watchlist": [
+      "600519",
+      "300750"
+    ],
+    "stock_code": "601398",
+    "discover_top_k": 3,
+    "diversify_discovery": true,
+    "edition": "evening"
+  },
+  "announcements": {
+    "601398": [
+      {
+        "id": "demo-after-close-litigation",
+        "title": "演示公告：关于重大诉讼事项的说明",
+        "content": "假设公司在收盘后披露一宗重大诉讼，涉案金额为8亿元。后续影响仍待案件进展确认。",
+        "published_at": "2025-12-31T18:00:00+08:00",
+        "source": "教学情景（虚构公告）"
+      }
+    ],
+    "300750": [
+      {
+        "id": "demo-positive-contract",
+        "title": "演示公告：签订动力电池重大供货合同",
+        "content": "假设公司已签订正式供货合同，合同金额为8亿元。具体履约与收入确认以交付进度为准。",
+        "published_at": "2025-12-30T18:00:00+08:00",
+        "source": "教学情景（虚构公告）"
+      }
+    ]
+  }
+}

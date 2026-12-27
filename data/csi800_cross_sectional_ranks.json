@@ -1,0 +1,4796 @@
+{
+  "603179": {
+    "debt_ratio": 63.08,
+    "debt_percentile_lowest": 73.22,
+    "roe": 9.77,
+    "roe_top_percentile": 28.66
+  },
+  "600519": {
+    "debt_ratio": 12.81,
+    "debt_percentile_lowest": 5.38,
+    "roe": 25.14,
+    "roe_top_percentile": 2.0
+  },
+  "300750": {
+    "debt_ratio": 61.27,
+    "debt_percentile_lowest": 69.84,
+    "roe": 15.6,
+    "roe_top_percentile": 9.51
+  },
+  "301536": {
+    "debt_ratio": 32.93,
+    "debt_percentile_lowest": 25.78,
+    "roe": 6.47,
+    "roe_top_percentile": 54.82
+  },
+  "688018": {
+    "debt_ratio": 12.74,
+    "debt_percentile_lowest": 5.26,
+    "roe": 8.73,
+    "roe_top_percentile": 37.17
+  },
+  "688578": {
+    "debt_ratio": 10.48,
+    "debt_percentile_lowest": 3.13,
+    "roe": 24.86,
+    "roe_top_percentile": 2.25
+  },
+  "300413": {
+    "debt_ratio": 29.55,
+    "debt_percentile_lowest": 20.9,
+    "roe": 4.39,
+    "roe_top_percentile": 71.09
+  },
+  "601001": {
+    "debt_ratio": 21.17,
+    "debt_percentile_lowest": 13.52,
+    "roe": 6.79,
+    "roe_top_percentile": 52.94
+  },
+  "601808": {
+    "debt_ratio": 44.26,
+    "debt_percentile_lowest": 41.43,
+    "roe": 6.98,
+    "roe_top_percentile": 51.69
+  },
+  "002812": {
+    "debt_ratio": 44.78,
+    "debt_percentile_lowest": 42.3,
+    "roe": -0.35,
+    "roe_top_percentile": 93.37
+  },
+  "600863": {
+    "debt_ratio": 38.22,
+    "debt_percentile_lowest": 32.42,
+    "roe": 13.9,
+    "roe_top_percentile": 14.27
+  },
+  "600316": {
+    "debt_ratio": 67.08,
+    "debt_percentile_lowest": 78.85,
+    "roe": 0.22,
+    "roe_top_percentile": 92.49
+  },
+  "600938": {
+    "debt_ratio": 30.09,
+    "debt_percentile_lowest": 21.53,
+    "roe": 12.98,
+    "roe_top_percentile": 16.4
+  },
+  "002436": {
+    "debt_ratio": 60.98,
+    "debt_percentile_lowest": 69.09,
+    "roe": 2.44,
+    "roe_top_percentile": 83.73
+  },
+  "600011": {
+    "debt_ratio": 63.78,
+    "debt_percentile_lowest": 74.22,
+    "roe": 10.09,
+    "roe_top_percentile": 26.53
+  },
+  "601298": {
+    "debt_ratio": 25.01,
+    "debt_percentile_lowest": 17.52,
+    "roe": 9.22,
+    "roe_top_percentile": 34.17
+  },
+  "603920": {
+    "debt_ratio": 30.48,
+    "debt_percentile_lowest": 21.9,
+    "roe": 9.36,
+    "roe_top_percentile": 32.29
+  },
+  "600025": {
+    "debt_ratio": 61.28,
+    "debt_percentile_lowest": 69.96,
+    "roe": 9.29,
+    "roe_top_percentile": 33.29
+  },
+  "688002": {
+    "debt_ratio": 36.9,
+    "debt_percentile_lowest": 31.04,
+    "roe": 11.36,
+    "roe_top_percentile": 20.9
+  },
+  "600968": {
+    "debt_ratio": 39.3,
+    "debt_percentile_lowest": 33.92,
+    "roe": 9.97,
+    "roe_top_percentile": 27.41
+  },
+  "600583": {
+    "debt_ratio": 39.35,
+    "debt_percentile_lowest": 34.17,
+    "roe": 5.95,
+    "roe_top_percentile": 58.45
+  },
+  "001286": {
+    "debt_ratio": 52.79,
+    "debt_percentile_lowest": 56.45,
+    "roe": 9.23,
+    "roe_top_percentile": 33.92
+  },
+  "601898": {
+    "debt_ratio": 45.82,
+    "debt_percentile_lowest": 44.31,
+    "roe": 7.93,
+    "roe_top_percentile": 42.55
+  },
+  "601928": {
+    "debt_ratio": 35.45,
+    "debt_percentile_lowest": 29.16,
+    "roe": 8.47,
+    "roe_top_percentile": 38.3
+  },
+  "601985": {
+    "debt_ratio": 68.94,
+    "debt_percentile_lowest": 81.23,
+    "roe": 6.86,
+    "roe_top_percentile": 52.44
+  },
+  "600028": {
+    "debt_ratio": 54.69,
+    "debt_percentile_lowest": 60.7,
+    "roe": 3.61,
+    "roe_top_percentile": 77.35
+  },
+  "600578": {
+    "debt_ratio": 61.84,
+    "debt_percentile_lowest": 71.09,
+    "roe": 10.48,
+    "roe_top_percentile": 24.16
+  },
+  "600282": {
+    "debt_ratio": 59.21,
+    "debt_percentile_lowest": 66.33,
+    "roe": 8.07,
+    "roe_top_percentile": 41.18
+  },
+  "600562": {
+    "debt_ratio": 33.62,
+    "debt_percentile_lowest": 26.78,
+    "roe": 5.73,
+    "roe_top_percentile": 60.7
+  },
+  "601139": {
+    "debt_ratio": 59.94,
+    "debt_percentile_lowest": 67.21,
+    "roe": 5.73,
+    "roe_top_percentile": 60.7
+  },
+  "000429": {
+    "debt_ratio": 42.04,
+    "debt_percentile_lowest": 37.8,
+    "roe": 14.25,
+    "roe_top_percentile": 13.02
+  },
+  "000999": {
+    "debt_ratio": 33.92,
+    "debt_percentile_lowest": 27.53,
+    "roe": 11.14,
+    "roe_top_percentile": 21.53
+  },
+  "002027": {
+    "debt_ratio": 29.26,
+    "debt_percentile_lowest": 20.65,
+    "roe": 25.75,
+    "roe_top_percentile": 1.75
+  },
+  "603565": {
+    "debt_ratio": 59.34,
+    "debt_percentile_lowest": 66.46,
+    "roe": 14.28,
+    "roe_top_percentile": 12.89
+  },
+  "601816": {
+    "debt_ratio": 21.01,
+    "debt_percentile_lowest": 13.14,
+    "roe": 5.04,
+    "roe_top_percentile": 66.71
+  },
+  "600511": {
+    "debt_ratio": 43.26,
+    "debt_percentile_lowest": 39.42,
+    "roe": 8.27,
+    "roe_top_percentile": 39.55
+  },
+  "000032": {
+    "debt_ratio": 82.38,
+    "debt_percentile_lowest": 93.87,
+    "roe": -4.88,
+    "roe_top_percentile": 97.5
+  },
+  "601019": {
+    "debt_ratio": 33.41,
+    "debt_percentile_lowest": 26.28,
+    "roe": 7.99,
+    "roe_top_percentile": 41.93
+  },
+  "003816": {
+    "debt_ratio": 60.83,
+    "debt_percentile_lowest": 68.59,
+    "roe": 6.91,
+    "roe_top_percentile": 52.19
+  },
+  "000539": {
+    "debt_ratio": 79.45,
+    "debt_percentile_lowest": 91.24,
+    "roe": 2.49,
+    "roe_top_percentile": 83.35
+  },
+  "002608": {
+    "debt_ratio": 51.25,
+    "debt_percentile_lowest": 54.07,
+    "roe": 10.3,
+    "roe_top_percentile": 25.41
+  },
+  "002461": {
+    "debt_ratio": 32.46,
+    "debt_percentile_lowest": 24.53,
+    "roe": 8.52,
+    "roe_top_percentile": 38.05
+  },
+  "601857": {
+    "debt_ratio": 38.38,
+    "debt_percentile_lowest": 32.79,
+    "roe": 8.2,
+    "roe_top_percentile": 40.05
+  },
+  "600023": {
+    "debt_ratio": 43.93,
+    "debt_percentile_lowest": 40.68,
+    "roe": 8.3,
+    "roe_top_percentile": 39.3
+  },
+  "688475": {
+    "debt_ratio": 33.85,
+    "debt_percentile_lowest": 27.16,
+    "roe": 7.48,
+    "roe_top_percentile": 44.93
+  },
+  "600339": {
+    "debt_ratio": 78.38,
+    "debt_percentile_lowest": 89.99,
+    "roe": 1.95,
+    "roe_top_percentile": 85.86
+  },
+  "600026": {
+    "debt_ratio": 50.45,
+    "debt_percentile_lowest": 52.32,
+    "roe": 7.26,
+    "roe_top_percentile": 47.68
+  },
+  "601077": {
+    "debt_ratio": 91.56,
+    "debt_percentile_lowest": 97.25,
+    "roe": 7.77,
+    "roe_top_percentile": 43.43
+  },
+  "600886": {
+    "debt_ratio": 61.16,
+    "debt_percentile_lowest": 69.59,
+    "roe": 9.06,
+    "roe_top_percentile": 35.29
+  },
+  "688281": {
+    "debt_ratio": 27.01,
+    "debt_percentile_lowest": 19.02,
+    "roe": 5.22,
+    "roe_top_percentile": 64.96
+  },
+  "600398": {
+    "debt_ratio": 44.79,
+    "debt_percentile_lowest": 42.43,
+    "roe": 10.34,
+    "roe_top_percentile": 24.91
+  },
+  "001965": {
+    "debt_ratio": 44.26,
+    "debt_percentile_lowest": 41.43,
+    "roe": 5.56,
+    "roe_top_percentile": 61.58
+  },
+  "001696": {
+    "debt_ratio": 53.32,
+    "debt_percentile_lowest": 57.45,
+    "roe": 13.82,
+    "roe_top_percentile": 14.52
+  },
+  "600803": {
+    "debt_ratio": 54.84,
+    "debt_percentile_lowest": 60.95,
+    "roe": 14.44,
+    "roe_top_percentile": 12.39
+  },
+  "601225": {
+    "debt_ratio": 42.17,
+    "debt_percentile_lowest": 38.05,
+    "roe": 13.46,
+    "roe_top_percentile": 15.64
+  },
+  "000582": {
+    "debt_ratio": 43.75,
+    "debt_percentile_lowest": 40.43,
+    "roe": 4.16,
+    "roe_top_percentile": 73.09
+  },
+  "600019": {
+    "debt_ratio": 40.65,
+    "debt_percentile_lowest": 35.79,
+    "roe": 3.9,
+    "roe_top_percentile": 75.84
+  },
+  "600535": {
+    "debt_ratio": 16.43,
+    "debt_percentile_lowest": 8.39,
+    "roe": 8.0,
+    "roe_top_percentile": 41.8
+  },
+  "601088": {
+    "debt_ratio": 24.36,
+    "debt_percentile_lowest": 16.77,
+    "roe": 10.28,
+    "roe_top_percentile": 25.53
+  },
+  "601880": {
+    "debt_ratio": 22.93,
+    "debt_percentile_lowest": 14.77,
+    "roe": 3.22,
+    "roe_top_percentile": 79.6
+  },
+  "601098": {
+    "debt_ratio": 38.3,
+    "debt_percentile_lowest": 32.67,
+    "roe": 7.4,
+    "roe_top_percentile": 45.56
+  },
+  "000895": {
+    "debt_ratio": 49.68,
+    "debt_percentile_lowest": 50.44,
+    "roe": 19.57,
+    "roe_top_percentile": 4.88
+  },
+  "600329": {
+    "debt_ratio": 22.11,
+    "debt_percentile_lowest": 14.14,
+    "roe": 23.89,
+    "roe_top_percentile": 2.63
+  },
+  "603288": {
+    "debt_ratio": 15.38,
+    "debt_percentile_lowest": 7.76,
+    "roe": 13.46,
+    "roe_top_percentile": 15.64
+  },
+  "600989": {
+    "debt_ratio": 49.1,
+    "debt_percentile_lowest": 49.94,
+    "roe": 19.48,
+    "roe_top_percentile": 5.26
+  },
+  "600027": {
+    "debt_ratio": 60.41,
+    "debt_percentile_lowest": 67.58,
+    "roe": 9.24,
+    "roe_top_percentile": 33.79
+  },
+  "600977": {
+    "debt_ratio": 39.34,
+    "debt_percentile_lowest": 34.04,
+    "roe": 0.6,
+    "roe_top_percentile": 90.36
+  },
+  "600674": {
+    "debt_ratio": 32.83,
+    "debt_percentile_lowest": 25.66,
+    "roe": 9.51,
+    "roe_top_percentile": 30.79
+  },
+  "601228": {
+    "debt_ratio": 52.79,
+    "debt_percentile_lowest": 56.45,
+    "roe": 3.52,
+    "roe_top_percentile": 77.72
+  },
+  "688297": {
+    "debt_ratio": 39.26,
+    "debt_percentile_lowest": 33.79,
+    "roe": 0.59,
+    "roe_top_percentile": 90.49
+  },
+  "600350": {
+    "debt_ratio": 63.83,
+    "debt_percentile_lowest": 74.47,
+    "roe": 5.87,
+    "roe_top_percentile": 59.32
+  },
+  "601766": {
+    "debt_ratio": 62.74,
+    "debt_percentile_lowest": 72.59,
+    "roe": 5.87,
+    "roe_top_percentile": 59.32
+  },
+  "002085": {
+    "debt_ratio": 43.79,
+    "debt_percentile_lowest": 40.55,
+    "roe": 9.6,
+    "roe_top_percentile": 30.16
+  },
+  "600600": {
+    "debt_ratio": 37.35,
+    "debt_percentile_lowest": 31.54,
+    "roe": 16.83,
+    "roe_top_percentile": 7.63
+  },
+  "600018": {
+    "debt_ratio": 29.84,
+    "debt_percentile_lowest": 21.28,
+    "roe": 8.05,
+    "roe_top_percentile": 41.55
+  },
+  "600585": {
+    "debt_ratio": 20.59,
+    "debt_percentile_lowest": 12.89,
+    "roe": 3.34,
+    "roe_top_percentile": 78.97
+  },
+  "000039": {
+    "debt_ratio": 60.62,
+    "debt_percentile_lowest": 68.21,
+    "roe": 2.97,
+    "roe_top_percentile": 80.98
+  },
+  "300999": {
+    "debt_ratio": 56.22,
+    "debt_percentile_lowest": 62.83,
+    "roe": 2.86,
+    "roe_top_percentile": 81.73
+  },
+  "603529": {
+    "debt_ratio": 63.34,
+    "debt_percentile_lowest": 73.72,
+    "roe": 19.17,
+    "roe_top_percentile": 5.63
+  },
+  "600893": {
+    "debt_ratio": 62.6,
+    "debt_percentile_lowest": 72.47,
+    "roe": 0.27,
+    "roe_top_percentile": 92.24
+  },
+  "300418": {
+    "debt_ratio": 19.64,
+    "debt_percentile_lowest": 12.02,
+    "roe": -4.74,
+    "roe_top_percentile": 97.25
+  },
+  "688009": {
+    "debt_ratio": 55.97,
+    "debt_percentile_lowest": 62.45,
+    "roe": 4.7,
+    "roe_top_percentile": 68.96
+  },
+  "600436": {
+    "debt_ratio": 13.95,
+    "debt_percentile_lowest": 6.01,
+    "roe": 14.71,
+    "roe_top_percentile": 11.89
+  },
+  "601000": {
+    "debt_ratio": 9.45,
+    "debt_percentile_lowest": 2.13,
+    "roe": 6.62,
+    "roe_top_percentile": 54.07
+  },
+  "600132": {
+    "debt_ratio": 67.92,
+    "debt_percentile_lowest": 80.35,
+    "roe": 61.96,
+    "roe_top_percentile": 0.13
+  },
+  "601018": {
+    "debt_ratio": 25.77,
+    "debt_percentile_lowest": 18.27,
+    "roe": 4.87,
+    "roe_top_percentile": 68.21
+  },
+  "000708": {
+    "debt_ratio": 60.28,
+    "debt_percentile_lowest": 67.46,
+    "roe": 10.3,
+    "roe_top_percentile": 25.41
+  },
+  "603345": {
+    "debt_ratio": 23.91,
+    "debt_percentile_lowest": 16.27,
+    "roe": 6.28,
+    "roe_top_percentile": 56.45
+  },
+  "688166": {
+    "debt_ratio": 52.77,
+    "debt_percentile_lowest": 56.2,
+    "roe": 2.06,
+    "roe_top_percentile": 85.36
+  },
+  "300002": {
+    "debt_ratio": 11.09,
+    "debt_percentile_lowest": 3.63,
+    "roe": 9.55,
+    "roe_top_percentile": 30.41
+  },
+  "688617": {
+    "debt_ratio": 12.24,
+    "debt_percentile_lowest": 4.51,
+    "roe": 20.85,
+    "roe_top_percentile": 4.01
+  },
+  "601006": {
+    "debt_ratio": 14.02,
+    "debt_percentile_lowest": 6.26,
+    "roe": 3.74,
+    "roe_top_percentile": 76.72
+  },
+  "300251": {
+    "debt_ratio": 12.63,
+    "debt_percentile_lowest": 5.01,
+    "roe": 21.73,
+    "roe_top_percentile": 3.38
+  },
+  "601800": {
+    "debt_ratio": 76.2,
+    "debt_percentile_lowest": 87.11,
+    "roe": 4.14,
+    "roe_top_percentile": 73.47
+  },
+  "601881": {
+    "debt_ratio": 82.3,
+    "debt_percentile_lowest": 93.74,
+    "roe": 7.2,
+    "roe_top_percentile": 48.94
+  },
+  "000423": {
+    "debt_ratio": 21.77,
+    "debt_percentile_lowest": 13.77,
+    "roe": 12.8,
+    "roe_top_percentile": 16.65
+  },
+  "600566": {
+    "debt_ratio": 16.18,
+    "debt_percentile_lowest": 8.01,
+    "roe": 7.39,
+    "roe_top_percentile": 45.81
+  },
+  "600871": {
+    "debt_ratio": 87.8,
+    "debt_percentile_lowest": 95.49,
+    "roe": 7.01,
+    "roe_top_percentile": 51.19
+  },
+  "600295": {
+    "debt_ratio": 45.62,
+    "debt_percentile_lowest": 43.93,
+    "roe": 8.12,
+    "roe_top_percentile": 40.55
+  },
+  "600062": {
+    "debt_ratio": 28.52,
+    "debt_percentile_lowest": 20.28,
+    "roe": 12.01,
+    "roe_top_percentile": 18.9
+  },
+  "600998": {
+    "debt_ratio": 68.77,
+    "debt_percentile_lowest": 80.85,
+    "roe": 6.99,
+    "roe_top_percentile": 51.44
+  },
+  "000729": {
+    "debt_ratio": 32.55,
+    "debt_percentile_lowest": 24.66,
+    "roe": 11.17,
+    "roe_top_percentile": 21.4
+  },
+  "600009": {
+    "debt_ratio": 36.85,
+    "debt_percentile_lowest": 30.91,
+    "roe": 3.89,
+    "roe_top_percentile": 76.1
+  },
+  "000598": {
+    "debt_ratio": 57.66,
+    "debt_percentile_lowest": 64.58,
+    "roe": 9.06,
+    "roe_top_percentile": 35.29
+  },
+  "600157": {
+    "debt_ratio": 51.91,
+    "debt_percentile_lowest": 54.94,
+    "roe": 0.42,
+    "roe_top_percentile": 91.36
+  },
+  "300832": {
+    "debt_ratio": 8.69,
+    "debt_percentile_lowest": 1.88,
+    "roe": 13.78,
+    "roe_top_percentile": 14.64
+  },
+  "002335": {
+    "debt_ratio": 54.39,
+    "debt_percentile_lowest": 59.82,
+    "roe": 5.45,
+    "roe_top_percentile": 62.95
+  },
+  "000883": {
+    "debt_ratio": 56.27,
+    "debt_percentile_lowest": 62.95,
+    "roe": 6.71,
+    "roe_top_percentile": 53.69
+  },
+  "600039": {
+    "debt_ratio": 78.9,
+    "debt_percentile_lowest": 90.74,
+    "roe": 10.4,
+    "roe_top_percentile": 24.53
+  },
+  "600380": {
+    "debt_ratio": 33.13,
+    "debt_percentile_lowest": 26.16,
+    "roe": 7.34,
+    "roe_top_percentile": 46.56
+  },
+  "600887": {
+    "debt_ratio": 60.55,
+    "debt_percentile_lowest": 67.96,
+    "roe": 18.52,
+    "roe_top_percentile": 6.01
+  },
+  "002415": {
+    "debt_ratio": 33.8,
+    "debt_percentile_lowest": 26.91,
+    "roe": 11.89,
+    "roe_top_percentile": 19.27
+  },
+  "000538": {
+    "debt_ratio": 25.36,
+    "debt_percentile_lowest": 18.02,
+    "roe": 12.02,
+    "roe_top_percentile": 18.77
+  },
+  "600764": {
+    "debt_ratio": 27.44,
+    "debt_percentile_lowest": 19.52,
+    "roe": 1.87,
+    "roe_top_percentile": 86.23
+  },
+  "601990": {
+    "debt_ratio": 78.13,
+    "debt_percentile_lowest": 89.61,
+    "roe": 5.1,
+    "roe_top_percentile": 65.83
+  },
+  "600098": {
+    "debt_ratio": 62.83,
+    "debt_percentile_lowest": 72.84,
+    "roe": 7.85,
+    "roe_top_percentile": 42.8
+  },
+  "601598": {
+    "debt_ratio": 48.02,
+    "debt_percentile_lowest": 48.31,
+    "roe": 6.74,
+    "roe_top_percentile": 53.32
+  },
+  "600188": {
+    "debt_ratio": 66.91,
+    "debt_percentile_lowest": 78.6,
+    "roe": 9.24,
+    "roe_top_percentile": 33.79
+  },
+  "601390": {
+    "debt_ratio": 77.88,
+    "debt_percentile_lowest": 89.24,
+    "roe": 4.72,
+    "roe_top_percentile": 68.71
+  },
+  "601186": {
+    "debt_ratio": 79.14,
+    "debt_percentile_lowest": 90.99,
+    "roe": 4.34,
+    "roe_top_percentile": 71.46
+  },
+  "600941": {
+    "debt_ratio": 33.96,
+    "debt_percentile_lowest": 27.78,
+    "roe": 8.44,
+    "roe_top_percentile": 38.8
+  },
+  "601668": {
+    "debt_ratio": 76.07,
+    "debt_percentile_lowest": 86.98,
+    "roe": 7.77,
+    "roe_top_percentile": 43.43
+  },
+  "600660": {
+    "debt_ratio": 49.79,
+    "debt_percentile_lowest": 50.69,
+    "roe": 19.91,
+    "roe_top_percentile": 4.63
+  },
+  "600820": {
+    "debt_ratio": 75.62,
+    "debt_percentile_lowest": 86.61,
+    "roe": 3.09,
+    "roe_top_percentile": 80.35
+  },
+  "000027": {
+    "debt_ratio": 61.85,
+    "debt_percentile_lowest": 71.21,
+    "roe": 3.91,
+    "roe_top_percentile": 75.72
+  },
+  "600348": {
+    "debt_ratio": 53.82,
+    "debt_percentile_lowest": 58.7,
+    "roe": 3.35,
+    "roe_top_percentile": 78.85
+  },
+  "000333": {
+    "debt_ratio": 60.54,
+    "debt_percentile_lowest": 67.83,
+    "roe": 17.18,
+    "roe_top_percentile": 7.13
+  },
+  "000703": {
+    "debt_ratio": 72.69,
+    "debt_percentile_lowest": 84.23,
+    "roe": 0.94,
+    "roe_top_percentile": 89.36
+  },
+  "600085": {
+    "debt_ratio": 32.57,
+    "debt_percentile_lowest": 24.91,
+    "roe": 8.62,
+    "roe_top_percentile": 37.67
+  },
+  "600008": {
+    "debt_ratio": 63.59,
+    "debt_percentile_lowest": 73.97,
+    "roe": 4.5,
+    "roe_top_percentile": 70.71
+  },
+  "689009": {
+    "debt_ratio": 64.95,
+    "debt_percentile_lowest": 75.97,
+    "roe": 25.1,
+    "roe_top_percentile": 2.13
+  },
+  "601995": {
+    "debt_ratio": 84.6,
+    "debt_percentile_lowest": 95.12,
+    "roe": 5.69,
+    "roe_top_percentile": 60.83
+  },
+  "600688": {
+    "debt_ratio": 41.78,
+    "debt_percentile_lowest": 37.42,
+    "roe": -1.78,
+    "roe_top_percentile": 95.62
+  },
+  "002032": {
+    "debt_ratio": 55.89,
+    "debt_percentile_lowest": 62.33,
+    "roe": 24.66,
+    "roe_top_percentile": 2.38
+  },
+  "600298": {
+    "debt_ratio": 48.85,
+    "debt_percentile_lowest": 49.44,
+    "roe": 9.64,
+    "roe_top_percentile": 29.91
+  },
+  "002568": {
+    "debt_ratio": 41.65,
+    "debt_percentile_lowest": 37.3,
+    "roe": 11.25,
+    "roe_top_percentile": 21.15
+  },
+  "600900": {
+    "debt_ratio": 59.04,
+    "debt_percentile_lowest": 65.96,
+    "roe": 12.75,
+    "roe_top_percentile": 16.9
+  },
+  "002422": {
+    "debt_ratio": 28.63,
+    "debt_percentile_lowest": 20.4,
+    "roe": 5.06,
+    "roe_top_percentile": 66.58
+  },
+  "002624": {
+    "debt_ratio": 36.04,
+    "debt_percentile_lowest": 30.16,
+    "roe": 9.4,
+    "roe_top_percentile": 31.79
+  },
+  "600415": {
+    "debt_ratio": 50.86,
+    "debt_percentile_lowest": 52.94,
+    "roe": 15.58,
+    "roe_top_percentile": 9.76
+  },
+  "601991": {
+    "debt_ratio": 66.22,
+    "debt_percentile_lowest": 77.47,
+    "roe": 7.38,
+    "roe_top_percentile": 46.06
+  },
+  "601919": {
+    "debt_ratio": 43.46,
+    "debt_percentile_lowest": 39.92,
+    "roe": 11.66,
+    "roe_top_percentile": 19.9
+  },
+  "601728": {
+    "debt_ratio": 46.89,
+    "debt_percentile_lowest": 46.93,
+    "roe": 6.72,
+    "roe_top_percentile": 53.57
+  },
+  "601669": {
+    "debt_ratio": 80.19,
+    "debt_percentile_lowest": 91.61,
+    "roe": 4.37,
+    "roe_top_percentile": 71.21
+  },
+  "000768": {
+    "debt_ratio": 70.58,
+    "debt_percentile_lowest": 82.48,
+    "roe": 4.55,
+    "roe_top_percentile": 69.96
+  },
+  "600332": {
+    "debt_ratio": 51.92,
+    "debt_percentile_lowest": 55.07,
+    "roe": 8.73,
+    "roe_top_percentile": 37.17
+  },
+  "000937": {
+    "debt_ratio": 59.59,
+    "debt_percentile_lowest": 66.83,
+    "roe": 2.14,
+    "roe_top_percentile": 85.11
+  },
+  "600995": {
+    "debt_ratio": 53.29,
+    "debt_percentile_lowest": 57.32,
+    "roe": 6.39,
+    "roe_top_percentile": 55.44
+  },
+  "601577": {
+    "debt_ratio": 93.31,
+    "debt_percentile_lowest": 99.37,
+    "roe": 8.11,
+    "roe_top_percentile": 40.8
+  },
+  "600808": {
+    "debt_ratio": 60.56,
+    "debt_percentile_lowest": 68.09,
+    "roe": 0.35,
+    "roe_top_percentile": 91.86
+  },
+  "600256": {
+    "debt_ratio": 56.78,
+    "debt_percentile_lowest": 63.83,
+    "roe": 4.25,
+    "roe_top_percentile": 72.09
+  },
+  "600765": {
+    "debt_ratio": 49.05,
+    "debt_percentile_lowest": 49.81,
+    "roe": 4.33,
+    "roe_top_percentile": 71.59
+  },
+  "601825": {
+    "debt_ratio": 91.64,
+    "debt_percentile_lowest": 97.5,
+    "roe": 8.39,
+    "roe_top_percentile": 39.05
+  },
+  "600906": {
+    "debt_ratio": 77.32,
+    "debt_percentile_lowest": 88.74,
+    "roe": 5.41,
+    "roe_top_percentile": 63.33
+  },
+  "601866": {
+    "debt_ratio": 76.41,
+    "debt_percentile_lowest": 87.73,
+    "roe": 4.53,
+    "roe_top_percentile": 70.21
+  },
+  "601872": {
+    "debt_ratio": 46.74,
+    "debt_percentile_lowest": 46.31,
+    "roe": 8.09,
+    "roe_top_percentile": 40.93
+  },
+  "600582": {
+    "debt_ratio": 45.22,
+    "debt_percentile_lowest": 43.43,
+    "roe": 9.17,
+    "roe_top_percentile": 34.42
+  },
+  "601618": {
+    "debt_ratio": 78.71,
+    "debt_percentile_lowest": 90.36,
+    "roe": 2.54,
+    "roe_top_percentile": 83.1
+  },
+  "300679": {
+    "debt_ratio": 34.53,
+    "debt_percentile_lowest": 28.79,
+    "roe": 7.41,
+    "roe_top_percentile": 45.18
+  },
+  "601998": {
+    "debt_ratio": 91.49,
+    "debt_percentile_lowest": 96.87,
+    "roe": 6.48,
+    "roe_top_percentile": 54.69
+  },
+  "601717": {
+    "debt_ratio": 50.22,
+    "debt_percentile_lowest": 51.69,
+    "roe": 15.74,
+    "roe_top_percentile": 9.14
+  },
+  "603939": {
+    "debt_ratio": 54.42,
+    "debt_percentile_lowest": 59.95,
+    "roe": 10.96,
+    "roe_top_percentile": 22.4
+  },
+  "302132": {
+    "debt_ratio": 81.14,
+    "debt_percentile_lowest": 92.74,
+    "roe": 10.88,
+    "roe_top_percentile": 22.53
+  },
+  "600795": {
+    "debt_ratio": 73.33,
+    "debt_percentile_lowest": 85.11,
+    "roe": 11.07,
+    "roe_top_percentile": 21.78
+  },
+  "601117": {
+    "debt_ratio": 70.14,
+    "debt_percentile_lowest": 82.23,
+    "roe": 6.46,
+    "roe_top_percentile": 54.94
+  },
+  "300623": {
+    "debt_ratio": 31.09,
+    "debt_percentile_lowest": 23.03,
+    "roe": 5.88,
+    "roe_top_percentile": 59.07
+  },
+  "001979": {
+    "debt_ratio": 67.79,
+    "debt_percentile_lowest": 79.97,
+    "roe": 2.38,
+    "roe_top_percentile": 83.98
+  },
+  "600637": {
+    "debt_ratio": 18.32,
+    "debt_percentile_lowest": 10.39,
+    "roe": 1.81,
+    "roe_top_percentile": 86.48
+  },
+  "000166": {
+    "debt_ratio": 80.67,
+    "debt_percentile_lowest": 92.49,
+    "roe": 7.21,
+    "roe_top_percentile": 48.81
+  },
+  "000728": {
+    "debt_ratio": 79.68,
+    "debt_percentile_lowest": 91.36,
+    "roe": 5.37,
+    "roe_top_percentile": 63.95
+  },
+  "600050": {
+    "debt_ratio": 43.45,
+    "debt_percentile_lowest": 39.8,
+    "roe": 5.1,
+    "roe_top_percentile": 65.83
+  },
+  "002851": {
+    "debt_ratio": 51.3,
+    "debt_percentile_lowest": 54.32,
+    "roe": 3.39,
+    "roe_top_percentile": 78.47
+  },
+  "002601": {
+    "debt_ratio": 59.16,
+    "debt_percentile_lowest": 66.21,
+    "roe": 7.13,
+    "roe_top_percentile": 49.56
+  },
+  "600642": {
+    "debt_ratio": 54.23,
+    "debt_percentile_lowest": 59.57,
+    "roe": 8.06,
+    "roe_top_percentile": 41.43
+  },
+  "600000": {
+    "debt_ratio": 91.5,
+    "debt_percentile_lowest": 97.0,
+    "roe": 4.66,
+    "roe_top_percentile": 69.09
+  },
+  "002673": {
+    "debt_ratio": 72.96,
+    "debt_percentile_lowest": 84.36,
+    "roe": 4.19,
+    "roe_top_percentile": 72.84
+  },
+  "300498": {
+    "debt_ratio": 49.41,
+    "debt_percentile_lowest": 50.19,
+    "roe": 11.98,
+    "roe_top_percentile": 19.02
+  },
+  "600754": {
+    "debt_ratio": 64.76,
+    "debt_percentile_lowest": 75.34,
+    "roe": 4.71,
+    "roe_top_percentile": 68.84
+  },
+  "002736": {
+    "debt_ratio": 77.3,
+    "debt_percentile_lowest": 88.61,
+    "roe": 7.19,
+    "roe_top_percentile": 49.06
+  },
+  "000786": {
+    "debt_ratio": 23.75,
+    "debt_percentile_lowest": 15.89,
+    "roe": 9.64,
+    "roe_top_percentile": 29.91
+  },
+  "000959": {
+    "debt_ratio": 57.22,
+    "debt_percentile_lowest": 64.08,
+    "roe": 1.89,
+    "roe_top_percentile": 86.11
+  },
+  "600958": {
+    "debt_ratio": 81.95,
+    "debt_percentile_lowest": 93.49,
+    "roe": 6.24,
+    "roe_top_percentile": 56.7
+  },
+  "601166": {
+    "debt_ratio": 91.54,
+    "debt_percentile_lowest": 97.12,
+    "roe": 7.08,
+    "roe_top_percentile": 50.69
+  },
+  "000932": {
+    "debt_ratio": 55.53,
+    "debt_percentile_lowest": 62.2,
+    "roe": 4.52,
+    "roe_top_percentile": 70.46
+  },
+  "600901": {
+    "debt_ratio": 84.28,
+    "debt_percentile_lowest": 94.99,
+    "roe": 9.78,
+    "roe_top_percentile": 28.54
+  },
+  "000750": {
+    "debt_ratio": 68.74,
+    "debt_percentile_lowest": 80.73,
+    "roe": 3.13,
+    "roe_top_percentile": 80.1
+  },
+  "600483": {
+    "debt_ratio": 38.26,
+    "debt_percentile_lowest": 32.54,
+    "roe": 7.58,
+    "roe_top_percentile": 44.06
+  },
+  "601997": {
+    "debt_ratio": 90.57,
+    "debt_percentile_lowest": 96.25,
+    "roe": 5.74,
+    "roe_top_percentile": 60.45
+  },
+  "000830": {
+    "debt_ratio": 46.62,
+    "debt_percentile_lowest": 46.06,
+    "roe": 5.37,
+    "roe_top_percentile": 63.95
+  },
+  "601319": {
+    "debt_ratio": 77.98,
+    "debt_percentile_lowest": 89.36,
+    "roe": 14.91,
+    "roe_top_percentile": 11.01
+  },
+  "600930": {
+    "debt_ratio": 70.05,
+    "debt_percentile_lowest": 82.1,
+    "roe": 5.88,
+    "roe_top_percentile": 59.07
+  },
+  "600369": {
+    "debt_ratio": 73.14,
+    "debt_percentile_lowest": 84.73,
+    "roe": 2.72,
+    "roe_top_percentile": 82.23
+  },
+  "000858": {
+    "debt_ratio": 31.6,
+    "debt_percentile_lowest": 23.65,
+    "roe": 5.08,
+    "roe_top_percentile": 66.33
+  },
+  "603369": {
+    "debt_ratio": 32.56,
+    "debt_percentile_lowest": 24.78,
+    "roe": 15.44,
+    "roe_top_percentile": 10.39
+  },
+  "600970": {
+    "debt_ratio": 60.73,
+    "debt_percentile_lowest": 68.46,
+    "roe": 9.36,
+    "roe_top_percentile": 32.29
+  },
+  "600109": {
+    "debt_ratio": 75.95,
+    "debt_percentile_lowest": 86.86,
+    "roe": 4.87,
+    "roe_top_percentile": 68.21
+  },
+  "000898": {
+    "debt_ratio": 52.0,
+    "debt_percentile_lowest": 55.19,
+    "roe": -4.46,
+    "roe_top_percentile": 96.87
+  },
+  "601966": {
+    "debt_ratio": 51.18,
+    "debt_percentile_lowest": 53.69,
+    "roe": 5.02,
+    "roe_top_percentile": 66.96
+  },
+  "601607": {
+    "debt_ratio": 62.14,
+    "debt_percentile_lowest": 71.59,
+    "roe": 6.79,
+    "roe_top_percentile": 52.94
+  },
+  "000591": {
+    "debt_ratio": 53.76,
+    "debt_percentile_lowest": 58.2,
+    "roe": 4.62,
+    "roe_top_percentile": 69.21
+  },
+  "600061": {
+    "debt_ratio": 81.31,
+    "debt_percentile_lowest": 92.99,
+    "roe": 5.08,
+    "roe_top_percentile": 66.33
+  },
+  "601868": {
+    "debt_ratio": 77.83,
+    "debt_percentile_lowest": 89.11,
+    "roe": 2.66,
+    "roe_top_percentile": 82.48
+  },
+  "603000": {
+    "debt_ratio": 23.05,
+    "debt_percentile_lowest": 15.02,
+    "roe": 0.92,
+    "roe_top_percentile": 89.61
+  },
+  "600377": {
+    "debt_ratio": 43.65,
+    "debt_percentile_lowest": 40.3,
+    "roe": 9.53,
+    "roe_top_percentile": 30.66
+  },
+  "300454": {
+    "debt_ratio": 38.13,
+    "debt_percentile_lowest": 32.29,
+    "roe": -0.87,
+    "roe_top_percentile": 94.24
+  },
+  "002153": {
+    "debt_ratio": 16.47,
+    "debt_percentile_lowest": 8.64,
+    "roe": 0.3,
+    "roe_top_percentile": 91.99
+  },
+  "601699": {
+    "debt_ratio": 40.45,
+    "debt_percentile_lowest": 35.42,
+    "roe": 3.36,
+    "roe_top_percentile": 78.72
+  },
+  "688608": {
+    "debt_ratio": 7.59,
+    "debt_percentile_lowest": 1.13,
+    "roe": 7.25,
+    "roe_top_percentile": 48.31
+  },
+  "002500": {
+    "debt_ratio": 77.18,
+    "debt_percentile_lowest": 88.49,
+    "roe": 4.0,
+    "roe_top_percentile": 74.84
+  },
+  "603568": {
+    "debt_ratio": 44.87,
+    "debt_percentile_lowest": 42.55,
+    "roe": 14.59,
+    "roe_top_percentile": 12.02
+  },
+  "600004": {
+    "debt_ratio": 30.7,
+    "debt_percentile_lowest": 22.4,
+    "roe": 5.75,
+    "roe_top_percentile": 60.08
+  },
+  "002926": {
+    "debt_ratio": 78.52,
+    "debt_percentile_lowest": 90.11,
+    "roe": 4.34,
+    "roe_top_percentile": 71.46
+  },
+  "601916": {
+    "debt_ratio": 93.9,
+    "debt_percentile_lowest": 99.75,
+    "roe": 5.76,
+    "roe_top_percentile": 59.95
+  },
+  "601377": {
+    "debt_ratio": 78.75,
+    "debt_percentile_lowest": 90.49,
+    "roe": 4.08,
+    "roe_top_percentile": 73.97
+  },
+  "600208": {
+    "debt_ratio": 56.66,
+    "debt_percentile_lowest": 63.7,
+    "roe": 1.3,
+    "roe_top_percentile": 88.24
+  },
+  "600060": {
+    "debt_ratio": 42.27,
+    "debt_percentile_lowest": 38.3,
+    "roe": 7.97,
+    "roe_top_percentile": 42.05
+  },
+  "601818": {
+    "debt_ratio": 91.62,
+    "debt_percentile_lowest": 97.37,
+    "roe": 6.15,
+    "roe_top_percentile": 57.07
+  },
+  "002299": {
+    "debt_ratio": 51.58,
+    "debt_percentile_lowest": 54.57,
+    "roe": 10.2,
+    "roe_top_percentile": 26.03
+  },
+  "600161": {
+    "debt_ratio": 9.69,
+    "debt_percentile_lowest": 2.5,
+    "roe": 7.14,
+    "roe_top_percentile": 49.44
+  },
+  "600601": {
+    "debt_ratio": 49.85,
+    "debt_percentile_lowest": 50.81,
+    "roe": 7.11,
+    "roe_top_percentile": 50.06
+  },
+  "601901": {
+    "debt_ratio": 80.39,
+    "debt_percentile_lowest": 91.99,
+    "roe": 7.54,
+    "roe_top_percentile": 44.43
+  },
+  "600015": {
+    "debt_ratio": 91.88,
+    "debt_percentile_lowest": 97.75,
+    "roe": 4.88,
+    "roe_top_percentile": 67.96
+  },
+  "000825": {
+    "debt_ratio": 46.36,
+    "debt_percentile_lowest": 45.68,
+    "roe": 1.71,
+    "roe_top_percentile": 86.86
+  },
+  "601788": {
+    "debt_ratio": 77.68,
+    "debt_percentile_lowest": 88.86,
+    "roe": 3.98,
+    "roe_top_percentile": 75.22
+  },
+  "001203": {
+    "debt_ratio": 61.06,
+    "debt_percentile_lowest": 69.34,
+    "roe": 8.95,
+    "roe_top_percentile": 35.79
+  },
+  "000623": {
+    "debt_ratio": 10.87,
+    "debt_percentile_lowest": 3.38,
+    "roe": 7.39,
+    "roe_top_percentile": 45.81
+  },
+  "601021": {
+    "debt_ratio": 60.93,
+    "debt_percentile_lowest": 68.96,
+    "roe": 12.85,
+    "roe_top_percentile": 16.52
+  },
+  "603233": {
+    "debt_ratio": 67.45,
+    "debt_percentile_lowest": 79.35,
+    "roe": 14.95,
+    "roe_top_percentile": 10.89
+  },
+  "601939": {
+    "debt_ratio": 91.94,
+    "debt_percentile_lowest": 98.0,
+    "roe": 7.08,
+    "roe_top_percentile": 50.69
+  },
+  "688425": {
+    "debt_ratio": 33.92,
+    "debt_percentile_lowest": 27.53,
+    "roe": 5.55,
+    "roe_top_percentile": 61.83
+  },
+  "000723": {
+    "debt_ratio": 65.32,
+    "debt_percentile_lowest": 76.35,
+    "roe": -5.39,
+    "roe_top_percentile": 97.62
+  },
+  "000661": {
+    "debt_ratio": 17.55,
+    "debt_percentile_lowest": 9.51,
+    "roe": 5.06,
+    "roe_top_percentile": 66.58
+  },
+  "000537": {
+    "debt_ratio": 72.43,
+    "debt_percentile_lowest": 83.85,
+    "roe": 4.03,
+    "roe_top_percentile": 74.34
+  },
+  "000528": {
+    "debt_ratio": 61.07,
+    "debt_percentile_lowest": 69.46,
+    "roe": 7.96,
+    "roe_top_percentile": 42.18
+  },
+  "601328": {
+    "debt_ratio": 91.67,
+    "debt_percentile_lowest": 97.62,
+    "roe": 5.47,
+    "roe_top_percentile": 62.58
+  },
+  "000921": {
+    "debt_ratio": 71.31,
+    "debt_percentile_lowest": 82.98,
+    "roe": 16.61,
+    "roe_top_percentile": 7.88
+  },
+  "000651": {
+    "debt_ratio": 62.8,
+    "debt_percentile_lowest": 72.72,
+    "roe": 14.86,
+    "roe_top_percentile": 11.51
+  },
+  "601878": {
+    "debt_ratio": 78.55,
+    "debt_percentile_lowest": 90.24,
+    "roe": 5.18,
+    "roe_top_percentile": 65.08
+  },
+  "600153": {
+    "debt_ratio": 74.27,
+    "debt_percentile_lowest": 85.48,
+    "roe": 1.59,
+    "roe_top_percentile": 87.48
+  },
+  "600038": {
+    "debt_ratio": 67.23,
+    "debt_percentile_lowest": 79.1,
+    "roe": 2.16,
+    "roe_top_percentile": 84.86
+  },
+  "300627": {
+    "debt_ratio": 25.0,
+    "debt_percentile_lowest": 17.4,
+    "roe": 12.38,
+    "roe_top_percentile": 18.02
+  },
+  "600570": {
+    "debt_ratio": 31.42,
+    "debt_percentile_lowest": 23.53,
+    "roe": 5.03,
+    "roe_top_percentile": 66.83
+  },
+  "600516": {
+    "debt_ratio": 14.87,
+    "debt_percentile_lowest": 7.13,
+    "roe": 0.7,
+    "roe_top_percentile": 89.99
+  },
+  "600104": {
+    "debt_ratio": 62.3,
+    "debt_percentile_lowest": 71.71,
+    "roe": 2.74,
+    "roe_top_percentile": 81.98
+  },
+  "600048": {
+    "debt_ratio": 73.27,
+    "debt_percentile_lowest": 84.86,
+    "roe": 1.41,
+    "roe_top_percentile": 87.86
+  },
+  "300144": {
+    "debt_ratio": 14.37,
+    "debt_percentile_lowest": 6.76,
+    "roe": 9.12,
+    "roe_top_percentile": 35.04
+  },
+  "601009": {
+    "debt_ratio": 92.73,
+    "debt_percentile_lowest": 98.75,
+    "roe": 8.5,
+    "roe_top_percentile": 38.17
+  },
+  "002311": {
+    "debt_ratio": 47.78,
+    "debt_percentile_lowest": 48.19,
+    "roe": 16.39,
+    "roe_top_percentile": 8.39
+  },
+  "300677": {
+    "debt_ratio": 53.79,
+    "debt_percentile_lowest": 58.32,
+    "roe": 5.09,
+    "roe_top_percentile": 66.08
+  },
+  "600486": {
+    "debt_ratio": 39.43,
+    "debt_percentile_lowest": 34.42,
+    "roe": 9.36,
+    "roe_top_percentile": 32.29
+  },
+  "002939": {
+    "debt_ratio": 76.4,
+    "debt_percentile_lowest": 87.48,
+    "roe": 6.11,
+    "roe_top_percentile": 57.7
+  },
+  "603816": {
+    "debt_ratio": 39.77,
+    "debt_percentile_lowest": 35.04,
+    "roe": 14.9,
+    "roe_top_percentile": 11.26
+  },
+  "600873": {
+    "debt_ratio": 38.0,
+    "debt_percentile_lowest": 32.04,
+    "roe": 18.77,
+    "roe_top_percentile": 5.88
+  },
+  "601229": {
+    "debt_ratio": 92.12,
+    "debt_percentile_lowest": 98.5,
+    "roe": 6.95,
+    "roe_top_percentile": 51.94
+  },
+  "600741": {
+    "debt_ratio": 65.41,
+    "debt_percentile_lowest": 76.47,
+    "roe": 7.26,
+    "roe_top_percentile": 47.68
+  },
+  "000738": {
+    "debt_ratio": 19.28,
+    "debt_percentile_lowest": 11.76,
+    "roe": 3.2,
+    "roe_top_percentile": 79.72
+  },
+  "600177": {
+    "debt_ratio": 41.39,
+    "debt_percentile_lowest": 37.17,
+    "roe": 5.49,
+    "roe_top_percentile": 62.2
+  },
+  "603899": {
+    "debt_ratio": 42.9,
+    "debt_percentile_lowest": 38.8,
+    "roe": 10.62,
+    "roe_top_percentile": 23.53
+  },
+  "600919": {
+    "debt_ratio": 92.97,
+    "debt_percentile_lowest": 99.12,
+    "roe": 9.13,
+    "roe_top_percentile": 34.92
+  },
+  "002841": {
+    "debt_ratio": 47.4,
+    "debt_percentile_lowest": 47.31,
+    "roe": 6.6,
+    "roe_top_percentile": 54.19
+  },
+  "600435": {
+    "debt_ratio": 54.6,
+    "debt_percentile_lowest": 60.45,
+    "roe": 4.27,
+    "roe_top_percentile": 71.84
+  },
+  "002444": {
+    "debt_ratio": 17.28,
+    "debt_percentile_lowest": 9.14,
+    "roe": 11.39,
+    "roe_top_percentile": 20.78
+  },
+  "601838": {
+    "debt_ratio": 92.65,
+    "debt_percentile_lowest": 98.62,
+    "roe": 9.32,
+    "roe_top_percentile": 33.04
+  },
+  "603766": {
+    "debt_ratio": 43.19,
+    "debt_percentile_lowest": 39.3,
+    "roe": 15.87,
+    "roe_top_percentile": 9.01
+  },
+  "603444": {
+    "debt_ratio": 21.96,
+    "debt_percentile_lowest": 14.02,
+    "roe": 22.56,
+    "roe_top_percentile": 3.0
+  },
+  "601658": {
+    "debt_ratio": 93.73,
+    "debt_percentile_lowest": 99.62,
+    "roe": 6.58,
+    "roe_top_percentile": 54.44
+  },
+  "601608": {
+    "debt_ratio": 52.51,
+    "debt_percentile_lowest": 55.82,
+    "roe": 3.08,
+    "roe_top_percentile": 80.48
+  },
+  "601555": {
+    "debt_ratio": 80.26,
+    "debt_percentile_lowest": 91.74,
+    "roe": 6.94,
+    "roe_top_percentile": 52.07
+  },
+  "601059": {
+    "debt_ratio": 78.77,
+    "debt_percentile_lowest": 90.61,
+    "roe": 5.13,
+    "roe_top_percentile": 65.46
+  },
+  "600918": {
+    "debt_ratio": 80.63,
+    "debt_percentile_lowest": 92.37,
+    "roe": 3.0,
+    "roe_top_percentile": 80.85
+  },
+  "601099": {
+    "debt_ratio": 50.28,
+    "debt_percentile_lowest": 51.94,
+    "roe": 2.47,
+    "roe_top_percentile": 83.6
+  },
+  "600905": {
+    "debt_ratio": 71.25,
+    "debt_percentile_lowest": 82.73,
+    "roe": 4.83,
+    "roe_top_percentile": 68.34
+  },
+  "601198": {
+    "debt_ratio": 74.53,
+    "debt_percentile_lowest": 85.73,
+    "roe": 5.4,
+    "roe_top_percentile": 63.45
+  },
+  "600848": {
+    "debt_ratio": 66.37,
+    "debt_percentile_lowest": 78.1,
+    "roe": 5.82,
+    "roe_top_percentile": 59.7
+  },
+  "600816": {
+    "debt_ratio": 35.7,
+    "debt_percentile_lowest": 29.54,
+    "roe": 0.37,
+    "roe_top_percentile": 91.74
+  },
+  "600704": {
+    "debt_ratio": 73.11,
+    "debt_percentile_lowest": 84.61,
+    "roe": 7.11,
+    "roe_top_percentile": 50.06
+  },
+  "600598": {
+    "debt_ratio": 25.66,
+    "debt_percentile_lowest": 18.15,
+    "roe": 16.55,
+    "roe_top_percentile": 8.01
+  },
+  "600655": {
+    "debt_ratio": 68.91,
+    "debt_percentile_lowest": 81.1,
+    "roe": -1.41,
+    "roe_top_percentile": 94.99
+  },
+  "600299": {
+    "debt_ratio": 32.69,
+    "debt_percentile_lowest": 25.41,
+    "roe": 5.86,
+    "roe_top_percentile": 59.45
+  },
+  "600372": {
+    "debt_ratio": 50.63,
+    "debt_percentile_lowest": 52.57,
+    "roe": 2.59,
+    "roe_top_percentile": 82.85
+  },
+  "600221": {
+    "debt_ratio": 96.8,
+    "debt_percentile_lowest": 100.0,
+    "roe": 52.86,
+    "roe_top_percentile": 0.25
+  },
+  "600219": {
+    "debt_ratio": 17.56,
+    "debt_percentile_lowest": 9.64,
+    "roe": 7.25,
+    "roe_top_percentile": 48.31
+  },
+  "300146": {
+    "debt_ratio": 18.6,
+    "debt_percentile_lowest": 11.26,
+    "roe": 8.02,
+    "roe_top_percentile": 41.68
+  },
+  "002603": {
+    "debt_ratio": 24.77,
+    "debt_percentile_lowest": 17.15,
+    "roe": 9.35,
+    "roe_top_percentile": 32.42
+  },
+  "002508": {
+    "debt_ratio": 31.4,
+    "debt_percentile_lowest": 23.28,
+    "roe": 10.14,
+    "roe_top_percentile": 26.41
+  },
+  "002352": {
+    "debt_ratio": 49.99,
+    "debt_percentile_lowest": 51.06,
+    "roe": 8.45,
+    "roe_top_percentile": 38.55
+  },
+  "002007": {
+    "debt_ratio": 18.55,
+    "debt_percentile_lowest": 11.14,
+    "roe": 6.9,
+    "roe_top_percentile": 52.32
+  },
+  "603129": {
+    "debt_ratio": 59.13,
+    "debt_percentile_lowest": 66.08,
+    "roe": 19.65,
+    "roe_top_percentile": 4.76
+  },
+  "000709": {
+    "debt_ratio": 74.84,
+    "debt_percentile_lowest": 86.11,
+    "roe": 1.39,
+    "roe_top_percentile": 87.98
+  },
+  "002714": {
+    "debt_ratio": 55.5,
+    "debt_percentile_lowest": 62.08,
+    "roe": 19.23,
+    "roe_top_percentile": 5.51
+  },
+  "605499": {
+    "debt_ratio": 63.24,
+    "debt_percentile_lowest": 73.47,
+    "roe": 42.74,
+    "roe_top_percentile": 0.5
+  },
+  "000155": {
+    "debt_ratio": 55.09,
+    "debt_percentile_lowest": 61.33,
+    "roe": 3.37,
+    "roe_top_percentile": 78.6
+  },
+  "000617": {
+    "debt_ratio": 82.72,
+    "debt_percentile_lowest": 94.24,
+    "roe": 3.81,
+    "roe_top_percentile": 76.35
+  },
+  "601066": {
+    "debt_ratio": 82.52,
+    "debt_percentile_lowest": 93.99,
+    "roe": 6.12,
+    "roe_top_percentile": 57.45
+  },
+  "688506": {
+    "debt_ratio": 41.79,
+    "debt_percentile_lowest": 37.55,
+    "roe": -6.9,
+    "roe_top_percentile": 98.12
+  },
+  "600276": {
+    "debt_ratio": 12.14,
+    "debt_percentile_lowest": 4.26,
+    "roe": 9.67,
+    "roe_top_percentile": 29.54
+  },
+  "603858": {
+    "debt_ratio": 48.53,
+    "debt_percentile_lowest": 48.94,
+    "roe": 8.21,
+    "roe_top_percentile": 39.92
+  },
+  "601958": {
+    "debt_ratio": 14.9,
+    "debt_percentile_lowest": 7.26,
+    "roe": 12.65,
+    "roe_top_percentile": 17.15
+  },
+  "603605": {
+    "debt_ratio": 32.61,
+    "debt_percentile_lowest": 25.28,
+    "roe": 18.09,
+    "roe_top_percentile": 6.63
+  },
+  "002916": {
+    "debt_ratio": 43.65,
+    "debt_percentile_lowest": 40.3,
+    "roe": 14.37,
+    "roe_top_percentile": 12.52
+  },
+  "600760": {
+    "debt_ratio": 62.6,
+    "debt_percentile_lowest": 72.47,
+    "roe": 6.24,
+    "roe_top_percentile": 56.7
+  },
+  "601456": {
+    "debt_ratio": 72.26,
+    "debt_percentile_lowest": 83.6,
+    "roe": 3.39,
+    "roe_top_percentile": 78.47
+  },
+  "600426": {
+    "debt_ratio": 29.6,
+    "debt_percentile_lowest": 21.03,
+    "roe": 7.26,
+    "roe_top_percentile": 47.68
+  },
+  "002739": {
+    "debt_ratio": 66.53,
+    "debt_percentile_lowest": 78.22,
+    "roe": 9.22,
+    "roe_top_percentile": 34.17
+  },
+  "002797": {
+    "debt_ratio": 67.89,
+    "debt_percentile_lowest": 80.23,
+    "roe": 4.52,
+    "roe_top_percentile": 70.46
+  },
+  "000568": {
+    "debt_ratio": 23.93,
+    "debt_percentile_lowest": 16.4,
+    "roe": 21.66,
+    "roe_top_percentile": 3.5
+  },
+  "002271": {
+    "debt_ratio": 50.22,
+    "debt_percentile_lowest": 51.69,
+    "roe": 3.89,
+    "roe_top_percentile": 76.1
+  },
+  "601169": {
+    "debt_ratio": 92.09,
+    "debt_percentile_lowest": 98.37,
+    "roe": 5.46,
+    "roe_top_percentile": 62.7
+  },
+  "300140": {
+    "debt_ratio": 52.52,
+    "debt_percentile_lowest": 55.94,
+    "roe": 6.28,
+    "roe_top_percentile": 56.45
+  },
+  "601216": {
+    "debt_ratio": 30.22,
+    "debt_percentile_lowest": 21.78,
+    "roe": 9.71,
+    "roe_top_percentile": 29.29
+  },
+  "600390": {
+    "debt_ratio": 65.08,
+    "debt_percentile_lowest": 76.22,
+    "roe": 1.7,
+    "roe_top_percentile": 87.11
+  },
+  "000088": {
+    "debt_ratio": 18.42,
+    "debt_percentile_lowest": 10.76,
+    "roe": 5.91,
+    "roe_top_percentile": 58.82
+  },
+  "300760": {
+    "debt_ratio": 25.34,
+    "debt_percentile_lowest": 17.9,
+    "roe": 19.26,
+    "roe_top_percentile": 5.38
+  },
+  "002001": {
+    "debt_ratio": 28.25,
+    "debt_percentile_lowest": 19.9,
+    "roe": 16.52,
+    "roe_top_percentile": 8.14
+  },
+  "002312": {
+    "debt_ratio": 53.83,
+    "debt_percentile_lowest": 58.82,
+    "roe": 4.54,
+    "roe_top_percentile": 70.09
+  },
+  "601108": {
+    "debt_ratio": 74.78,
+    "debt_percentile_lowest": 85.98,
+    "roe": 5.45,
+    "roe_top_percentile": 62.95
+  },
+  "601799": {
+    "debt_ratio": 39.26,
+    "debt_percentile_lowest": 33.79,
+    "roe": 10.31,
+    "roe_top_percentile": 25.03
+  },
+  "000415": {
+    "debt_ratio": 83.91,
+    "debt_percentile_lowest": 94.74,
+    "roe": -4.76,
+    "roe_top_percentile": 97.37
+  },
+  "601236": {
+    "debt_ratio": 55.99,
+    "debt_percentile_lowest": 62.58,
+    "roe": 3.5,
+    "roe_top_percentile": 77.85
+  },
+  "603658": {
+    "debt_ratio": 24.57,
+    "debt_percentile_lowest": 17.02,
+    "roe": 9.83,
+    "roe_top_percentile": 28.29
+  },
+  "601162": {
+    "debt_ratio": 69.81,
+    "debt_percentile_lowest": 81.73,
+    "roe": 0.56,
+    "roe_top_percentile": 90.74
+  },
+  "600036": {
+    "debt_ratio": 89.92,
+    "debt_percentile_lowest": 95.99,
+    "roe": 8.98,
+    "roe_top_percentile": 35.42
+  },
+  "601016": {
+    "debt_ratio": 58.69,
+    "debt_percentile_lowest": 65.46,
+    "roe": 4.22,
+    "roe_top_percentile": 72.34
+  },
+  "600016": {
+    "debt_ratio": 91.1,
+    "debt_percentile_lowest": 96.5,
+    "roe": 4.16,
+    "roe_top_percentile": 73.09
+  },
+  "688271": {
+    "debt_ratio": 30.08,
+    "debt_percentile_lowest": 21.4,
+    "roe": 5.38,
+    "roe_top_percentile": 63.58
+  },
+  "600595": {
+    "debt_ratio": 31.03,
+    "debt_percentile_lowest": 22.9,
+    "roe": 7.12,
+    "roe_top_percentile": 49.81
+  },
+  "002648": {
+    "debt_ratio": 54.02,
+    "debt_percentile_lowest": 59.32,
+    "roe": 11.72,
+    "roe_top_percentile": 19.77
+  },
+  "000157": {
+    "debt_ratio": 53.8,
+    "debt_percentile_lowest": 58.57,
+    "roe": 6.72,
+    "roe_top_percentile": 53.57
+  },
+  "603298": {
+    "debt_ratio": 35.88,
+    "debt_percentile_lowest": 29.66,
+    "roe": 15.39,
+    "roe_top_percentile": 10.51
+  },
+  "300458": {
+    "debt_ratio": 18.02,
+    "debt_percentile_lowest": 9.89,
+    "roe": 8.9,
+    "roe_top_percentile": 36.17
+  },
+  "600021": {
+    "debt_ratio": 69.8,
+    "debt_percentile_lowest": 81.6,
+    "roe": 9.89,
+    "roe_top_percentile": 27.78
+  },
+  "000776": {
+    "debt_ratio": 83.27,
+    "debt_percentile_lowest": 94.49,
+    "roe": 7.12,
+    "roe_top_percentile": 49.81
+  },
+  "600517": {
+    "debt_ratio": 44.03,
+    "debt_percentile_lowest": 40.93,
+    "roe": 9.64,
+    "roe_top_percentile": 29.91
+  },
+  "002044": {
+    "debt_ratio": 55.42,
+    "debt_percentile_lowest": 61.95,
+    "roe": 0.66,
+    "roe_top_percentile": 90.11
+  },
+  "600030": {
+    "debt_ratio": 84.17,
+    "debt_percentile_lowest": 94.87,
+    "roe": 7.42,
+    "roe_top_percentile": 45.06
+  },
+  "600029": {
+    "debt_ratio": 83.39,
+    "debt_percentile_lowest": 94.62,
+    "roe": 6.23,
+    "roe_top_percentile": 56.82
+  },
+  "300059": {
+    "debt_ratio": 76.63,
+    "debt_percentile_lowest": 88.11,
+    "roe": 10.24,
+    "roe_top_percentile": 25.91
+  },
+  "603833": {
+    "debt_ratio": 45.21,
+    "debt_percentile_lowest": 43.3,
+    "roe": 9.46,
+    "roe_top_percentile": 31.41
+  },
+  "600170": {
+    "debt_ratio": 85.54,
+    "debt_percentile_lowest": 95.37,
+    "roe": 2.4,
+    "roe_top_percentile": 83.85
+  },
+  "688538": {
+    "debt_ratio": 68.44,
+    "debt_percentile_lowest": 80.6,
+    "roe": -15.81,
+    "roe_top_percentile": 99.37
+  },
+  "601211": {
+    "debt_ratio": 83.13,
+    "debt_percentile_lowest": 94.37,
+    "roe": 6.81,
+    "roe_top_percentile": 52.69
+  },
+  "601398": {
+    "debt_ratio": 92.06,
+    "debt_percentile_lowest": 98.12,
+    "roe": 6.48,
+    "roe_top_percentile": 54.69
+  },
+  "600100": {
+    "debt_ratio": 58.44,
+    "debt_percentile_lowest": 65.33,
+    "roe": 2.04,
+    "roe_top_percentile": 85.48
+  },
+  "300001": {
+    "debt_ratio": 64.45,
+    "debt_percentile_lowest": 75.09,
+    "roe": 8.55,
+    "roe_top_percentile": 37.92
+  },
+  "600309": {
+    "debt_ratio": 64.57,
+    "debt_percentile_lowest": 75.22,
+    "roe": 8.71,
+    "roe_top_percentile": 37.3
+  },
+  "000733": {
+    "debt_ratio": 18.2,
+    "debt_percentile_lowest": 10.01,
+    "roe": 4.08,
+    "roe_top_percentile": 73.97
+  },
+  "601128": {
+    "debt_ratio": 91.9,
+    "debt_percentile_lowest": 97.87,
+    "roe": 11.02,
+    "roe_top_percentile": 22.03
+  },
+  "001391": {
+    "debt_ratio": 10.19,
+    "debt_percentile_lowest": 2.88,
+    "roe": 7.04,
+    "roe_top_percentile": 51.06
+  },
+  "601156": {
+    "debt_ratio": 32.38,
+    "debt_percentile_lowest": 24.28,
+    "roe": 10.5,
+    "roe_top_percentile": 24.03
+  },
+  "603589": {
+    "debt_ratio": 16.77,
+    "debt_percentile_lowest": 8.76,
+    "roe": 7.08,
+    "roe_top_percentile": 50.69
+  },
+  "603885": {
+    "debt_ratio": 80.33,
+    "debt_percentile_lowest": 91.86,
+    "roe": 11.08,
+    "roe_top_percentile": 21.65
+  },
+  "688187": {
+    "debt_ratio": 35.94,
+    "debt_percentile_lowest": 29.91,
+    "roe": 6.62,
+    "roe_top_percentile": 54.07
+  },
+  "600546": {
+    "debt_ratio": 49.71,
+    "debt_percentile_lowest": 50.56,
+    "roe": 6.39,
+    "roe_top_percentile": 55.44
+  },
+  "600862": {
+    "debt_ratio": 26.73,
+    "debt_percentile_lowest": 18.77,
+    "roe": 10.81,
+    "roe_top_percentile": 22.78
+  },
+  "600885": {
+    "debt_ratio": 36.54,
+    "debt_percentile_lowest": 30.66,
+    "roe": 14.07,
+    "roe_top_percentile": 13.89
+  },
+  "600602": {
+    "debt_ratio": 39.0,
+    "debt_percentile_lowest": 33.54,
+    "roe": 3.01,
+    "roe_top_percentile": 80.73
+  },
+  "603893": {
+    "debt_ratio": 17.08,
+    "debt_percentile_lowest": 8.89,
+    "roe": 18.39,
+    "roe_top_percentile": 6.13
+  },
+  "300003": {
+    "debt_ratio": 30.71,
+    "debt_percentile_lowest": 22.53,
+    "roe": 6.12,
+    "roe_top_percentile": 57.45
+  },
+  "000987": {
+    "debt_ratio": 77.17,
+    "debt_percentile_lowest": 88.36,
+    "roe": 9.16,
+    "roe_top_percentile": 34.54
+  },
+  "000683": {
+    "debt_ratio": 50.17,
+    "debt_percentile_lowest": 51.31,
+    "roe": 7.31,
+    "roe_top_percentile": 47.06
+  },
+  "003035": {
+    "debt_ratio": 66.29,
+    "debt_percentile_lowest": 77.6,
+    "roe": 4.91,
+    "roe_top_percentile": 67.58
+  },
+  "601988": {
+    "debt_ratio": 91.38,
+    "debt_percentile_lowest": 96.62,
+    "roe": 5.74,
+    "roe_top_percentile": 60.45
+  },
+  "002945": {
+    "debt_ratio": 76.49,
+    "debt_percentile_lowest": 87.98,
+    "roe": 6.11,
+    "roe_top_percentile": 57.7
+  },
+  "000792": {
+    "debt_ratio": 13.97,
+    "debt_percentile_lowest": 6.13,
+    "roe": 10.97,
+    "roe_top_percentile": 22.28
+  },
+  "688708": {
+    "debt_ratio": 13.02,
+    "debt_percentile_lowest": 5.63,
+    "roe": 7.52,
+    "roe_top_percentile": 44.68
+  },
+  "002265": {
+    "debt_ratio": 52.33,
+    "debt_percentile_lowest": 55.44,
+    "roe": 0.82,
+    "roe_top_percentile": 89.86
+  },
+  "002078": {
+    "debt_ratio": 47.67,
+    "debt_percentile_lowest": 47.93,
+    "roe": 8.29,
+    "roe_top_percentile": 39.42
+  },
+  "002773": {
+    "debt_ratio": 7.29,
+    "debt_percentile_lowest": 1.0,
+    "roe": 11.27,
+    "roe_top_percentile": 21.03
+  },
+  "002304": {
+    "debt_ratio": 18.22,
+    "debt_percentile_lowest": 10.26,
+    "roe": 8.19,
+    "roe_top_percentile": 40.18
+  },
+  "000400": {
+    "debt_ratio": 50.47,
+    "debt_percentile_lowest": 52.44,
+    "roe": 7.61,
+    "roe_top_percentile": 43.93
+  },
+  "000001": {
+    "debt_ratio": 91.02,
+    "debt_percentile_lowest": 96.37,
+    "roe": 7.4,
+    "roe_top_percentile": 45.56
+  },
+  "300628": {
+    "debt_ratio": 11.34,
+    "debt_percentile_lowest": 3.75,
+    "roe": 22.57,
+    "roe_top_percentile": 2.88
+  },
+  "300896": {
+    "debt_ratio": 8.2,
+    "debt_percentile_lowest": 1.63,
+    "roe": 14.79,
+    "roe_top_percentile": 11.76
+  },
+  "000983": {
+    "debt_ratio": 56.36,
+    "debt_percentile_lowest": 63.2,
+    "roe": 3.91,
+    "roe_top_percentile": 75.72
+  },
+  "601688": {
+    "debt_ratio": 79.97,
+    "debt_percentile_lowest": 91.49,
+    "roe": 6.2,
+    "roe_top_percentile": 56.95
+  },
+  "600690": {
+    "debt_ratio": 56.48,
+    "debt_percentile_lowest": 63.45,
+    "roe": 14.53,
+    "roe_top_percentile": 12.27
+  },
+  "600032": {
+    "debt_ratio": 67.1,
+    "debt_percentile_lowest": 78.97,
+    "roe": 4.74,
+    "roe_top_percentile": 68.46
+  },
+  "603341": {
+    "debt_ratio": 78.98,
+    "debt_percentile_lowest": 90.86,
+    "roe": 8.84,
+    "roe_top_percentile": 36.55
+  },
+  "002138": {
+    "debt_ratio": 45.92,
+    "debt_percentile_lowest": 44.68,
+    "roe": 11.81,
+    "roe_top_percentile": 19.65
+  },
+  "601111": {
+    "debt_ratio": 87.88,
+    "debt_percentile_lowest": 95.62,
+    "roe": 4.03,
+    "roe_top_percentile": 74.34
+  },
+  "000800": {
+    "debt_ratio": 64.91,
+    "debt_percentile_lowest": 75.84,
+    "roe": 1.41,
+    "roe_top_percentile": 87.86
+  },
+  "000739": {
+    "debt_ratio": 46.34,
+    "debt_percentile_lowest": 45.56,
+    "roe": 10.8,
+    "roe_top_percentile": 22.9
+  },
+  "000629": {
+    "debt_ratio": 14.3,
+    "debt_percentile_lowest": 6.63,
+    "roe": -1.21,
+    "roe_top_percentile": 94.74
+  },
+  "300604": {
+    "debt_ratio": 51.23,
+    "debt_percentile_lowest": 53.94,
+    "roe": 20.13,
+    "roe_top_percentile": 4.26
+  },
+  "002371": {
+    "debt_ratio": 50.9,
+    "debt_percentile_lowest": 53.07,
+    "roe": 14.23,
+    "roe_top_percentile": 13.14
+  },
+  "000625": {
+    "debt_ratio": 57.55,
+    "debt_percentile_lowest": 64.33,
+    "roe": 3.96,
+    "roe_top_percentile": 75.47
+  },
+  "601696": {
+    "debt_ratio": 79.44,
+    "debt_percentile_lowest": 91.11,
+    "roe": 4.57,
+    "roe_top_percentile": 69.71
+  },
+  "603806": {
+    "debt_ratio": 19.74,
+    "debt_percentile_lowest": 12.27,
+    "roe": 4.19,
+    "roe_top_percentile": 72.84
+  },
+  "688303": {
+    "debt_ratio": 8.2,
+    "debt_percentile_lowest": 1.63,
+    "roe": -2.75,
+    "roe_top_percentile": 96.12
+  },
+  "600292": {
+    "debt_ratio": 44.38,
+    "debt_percentile_lowest": 41.8,
+    "roe": 1.08,
+    "roe_top_percentile": 88.74
+  },
+  "688248": {
+    "debt_ratio": 32.46,
+    "debt_percentile_lowest": 24.53,
+    "roe": 8.96,
+    "roe_top_percentile": 35.67
+  },
+  "301301": {
+    "debt_ratio": 23.03,
+    "debt_percentile_lowest": 14.89,
+    "roe": 7.71,
+    "roe_top_percentile": 43.8
+  },
+  "600563": {
+    "debt_ratio": 30.86,
+    "debt_percentile_lowest": 22.78,
+    "roe": 15.5,
+    "roe_top_percentile": 10.14
+  },
+  "688183": {
+    "debt_ratio": 54.02,
+    "debt_percentile_lowest": 59.32,
+    "roe": 21.61,
+    "roe_top_percentile": 3.63
+  },
+  "000009": {
+    "debt_ratio": 59.59,
+    "debt_percentile_lowest": 66.83,
+    "roe": 2.81,
+    "roe_top_percentile": 81.85
+  },
+  "000783": {
+    "debt_ratio": 78.23,
+    "debt_percentile_lowest": 89.74,
+    "roe": 8.11,
+    "roe_top_percentile": 40.8
+  },
+  "600926": {
+    "debt_ratio": 92.9,
+    "debt_percentile_lowest": 99.0,
+    "roe": 9.75,
+    "roe_top_percentile": 28.79
+  },
+  "002152": {
+    "debt_ratio": 46.77,
+    "debt_percentile_lowest": 46.56,
+    "roe": 4.73,
+    "roe_top_percentile": 68.59
+  },
+  "601600": {
+    "debt_ratio": 46.38,
+    "debt_percentile_lowest": 45.81,
+    "roe": 14.81,
+    "roe_top_percentile": 11.64
+  },
+  "000878": {
+    "debt_ratio": 65.49,
+    "debt_percentile_lowest": 76.72,
+    "roe": 11.48,
+    "roe_top_percentile": 20.4
+  },
+  "002463": {
+    "debt_ratio": 46.78,
+    "debt_percentile_lowest": 46.68,
+    "roe": 19.49,
+    "roe_top_percentile": 5.13
+  },
+  "601633": {
+    "debt_ratio": 60.88,
+    "debt_percentile_lowest": 68.84,
+    "roe": 9.99,
+    "roe_top_percentile": 26.78
+  },
+  "002583": {
+    "debt_ratio": 74.69,
+    "debt_percentile_lowest": 85.86,
+    "roe": 7.28,
+    "roe_top_percentile": 47.18
+  },
+  "603338": {
+    "debt_ratio": 34.79,
+    "debt_percentile_lowest": 29.04,
+    "roe": 14.35,
+    "roe_top_percentile": 12.77
+  },
+  "300487": {
+    "debt_ratio": 34.5,
+    "debt_percentile_lowest": 28.66,
+    "roe": 15.58,
+    "roe_top_percentile": 9.76
+  },
+  "300496": {
+    "debt_ratio": 21.06,
+    "debt_percentile_lowest": 13.27,
+    "roe": 2.27,
+    "roe_top_percentile": 84.36
+  },
+  "601666": {
+    "debt_ratio": 63.17,
+    "debt_percentile_lowest": 73.34,
+    "roe": 1.03,
+    "roe_top_percentile": 88.86
+  },
+  "688220": {
+    "debt_ratio": 19.68,
+    "debt_percentile_lowest": 12.14,
+    "roe": -5.94,
+    "roe_top_percentile": 98.0
+  },
+  "002252": {
+    "debt_ratio": 14.3,
+    "debt_percentile_lowest": 6.63,
+    "roe": 4.51,
+    "roe_top_percentile": 70.59
+  },
+  "002340": {
+    "debt_ratio": 64.96,
+    "debt_percentile_lowest": 76.1,
+    "roe": 5.37,
+    "roe_top_percentile": 63.95
+  },
+  "002532": {
+    "debt_ratio": 48.1,
+    "debt_percentile_lowest": 48.44,
+    "roe": 11.5,
+    "roe_top_percentile": 20.15
+  },
+  "601136": {
+    "debt_ratio": 74.14,
+    "debt_percentile_lowest": 85.36,
+    "roe": 5.85,
+    "roe_top_percentile": 59.57
+  },
+  "002120": {
+    "debt_ratio": 42.95,
+    "debt_percentile_lowest": 38.92,
+    "roe": 3.53,
+    "roe_top_percentile": 77.6
+  },
+  "000425": {
+    "debt_ratio": 65.86,
+    "debt_percentile_lowest": 76.97,
+    "roe": 9.98,
+    "roe_top_percentile": 27.03
+  },
+  "603049": {
+    "debt_ratio": 52.73,
+    "debt_percentile_lowest": 56.07,
+    "roe": 14.55,
+    "roe_top_percentile": 12.14
+  },
+  "600031": {
+    "debt_ratio": 52.49,
+    "debt_percentile_lowest": 55.69,
+    "roe": 9.72,
+    "roe_top_percentile": 29.16
+  },
+  "000301": {
+    "debt_ratio": 82.26,
+    "debt_percentile_lowest": 93.62,
+    "roe": 0.37,
+    "roe_top_percentile": 91.74
+  },
+  "002594": {
+    "debt_ratio": 71.35,
+    "debt_percentile_lowest": 83.1,
+    "roe": 9.5,
+    "roe_top_percentile": 31.04
+  },
+  "600763": {
+    "debt_ratio": 25.1,
+    "debt_percentile_lowest": 17.65,
+    "roe": 12.67,
+    "roe_top_percentile": 17.02
+  },
+  "601318": {
+    "debt_ratio": 89.94,
+    "debt_percentile_lowest": 96.12,
+    "roe": 13.47,
+    "roe_top_percentile": 15.39
+  },
+  "300015": {
+    "debt_ratio": 33.53,
+    "debt_percentile_lowest": 26.53,
+    "roe": 13.88,
+    "roe_top_percentile": 14.39
+  },
+  "000408": {
+    "debt_ratio": 7.79,
+    "debt_percentile_lowest": 1.25,
+    "roe": 18.2,
+    "roe_top_percentile": 6.38
+  },
+  "300699": {
+    "debt_ratio": 36.03,
+    "debt_percentile_lowest": 30.04,
+    "roe": 7.51,
+    "roe_top_percentile": 44.81
+  },
+  "603160": {
+    "debt_ratio": 14.86,
+    "debt_percentile_lowest": 7.01,
+    "roe": 7.25,
+    "roe_top_percentile": 48.31
+  },
+  "603077": {
+    "debt_ratio": 35.94,
+    "debt_percentile_lowest": 29.91,
+    "roe": 0.5,
+    "roe_top_percentile": 90.99
+  },
+  "002262": {
+    "debt_ratio": 11.06,
+    "debt_percentile_lowest": 3.5,
+    "roe": 13.65,
+    "roe_top_percentile": 14.89
+  },
+  "002131": {
+    "debt_ratio": 39.75,
+    "debt_percentile_lowest": 34.92,
+    "roe": 4.45,
+    "roe_top_percentile": 70.96
+  },
+  "002410": {
+    "debt_ratio": 36.52,
+    "debt_percentile_lowest": 30.54,
+    "roe": 5.23,
+    "roe_top_percentile": 64.83
+  },
+  "001221": {
+    "debt_ratio": 35.65,
+    "debt_percentile_lowest": 29.41,
+    "roe": 17.64,
+    "roe_top_percentile": 7.01
+  },
+  "002966": {
+    "debt_ratio": 92.09,
+    "debt_percentile_lowest": 98.37,
+    "roe": 7.57,
+    "roe_top_percentile": 44.18
+  },
+  "600845": {
+    "debt_ratio": 48.26,
+    "debt_percentile_lowest": 48.69,
+    "roe": 9.98,
+    "roe_top_percentile": 27.03
+  },
+  "600010": {
+    "debt_ratio": 60.46,
+    "debt_percentile_lowest": 67.71,
+    "roe": 0.45,
+    "roe_top_percentile": 91.11
+  },
+  "600809": {
+    "debt_ratio": 28.0,
+    "debt_percentile_lowest": 19.65,
+    "roe": 29.41,
+    "roe_top_percentile": 1.13
+  },
+  "601865": {
+    "debt_ratio": 46.81,
+    "debt_percentile_lowest": 46.81,
+    "roe": 2.87,
+    "roe_top_percentile": 81.6
+  },
+  "601288": {
+    "debt_ratio": 93.4,
+    "debt_percentile_lowest": 99.5,
+    "roe": 6.97,
+    "roe_top_percentile": 51.81
+  },
+  "603156": {
+    "debt_ratio": 20.56,
+    "debt_percentile_lowest": 12.77,
+    "roe": 12.45,
+    "roe_top_percentile": 17.77
+  },
+  "000519": {
+    "debt_ratio": 40.76,
+    "debt_percentile_lowest": 36.17,
+    "roe": -0.58,
+    "roe_top_percentile": 93.99
+  },
+  "000050": {
+    "debt_ratio": 61.46,
+    "debt_percentile_lowest": 70.59,
+    "roe": 1.14,
+    "roe_top_percentile": 88.49
+  },
+  "002195": {
+    "debt_ratio": 3.32,
+    "debt_percentile_lowest": 0.25,
+    "roe": 1.83,
+    "roe_top_percentile": 86.36
+  },
+  "002670": {
+    "debt_ratio": 76.83,
+    "debt_percentile_lowest": 88.24,
+    "roe": 2.14,
+    "roe_top_percentile": 85.11
+  },
+  "002423": {
+    "debt_ratio": 80.6,
+    "debt_percentile_lowest": 92.24,
+    "roe": 4.59,
+    "roe_top_percentile": 69.59
+  },
+  "002984": {
+    "debt_ratio": 24.92,
+    "debt_percentile_lowest": 17.27,
+    "roe": 7.33,
+    "roe_top_percentile": 46.81
+  },
+  "603308": {
+    "debt_ratio": 62.5,
+    "debt_percentile_lowest": 71.96,
+    "roe": 5.78,
+    "roe_top_percentile": 59.82
+  },
+  "600126": {
+    "debt_ratio": 41.33,
+    "debt_percentile_lowest": 37.05,
+    "roe": 0.52,
+    "roe_top_percentile": 90.86
+  },
+  "300033": {
+    "debt_ratio": 34.49,
+    "debt_percentile_lowest": 28.54,
+    "roe": 16.08,
+    "roe_top_percentile": 8.76
+  },
+  "000963": {
+    "debt_ratio": 38.65,
+    "debt_percentile_lowest": 33.17,
+    "roe": 11.39,
+    "roe_top_percentile": 20.78
+  },
+  "688213": {
+    "debt_ratio": 52.83,
+    "debt_percentile_lowest": 56.57,
+    "roe": 14.18,
+    "roe_top_percentile": 13.39
+  },
+  "600196": {
+    "debt_ratio": 48.52,
+    "debt_percentile_lowest": 48.81,
+    "roe": 5.25,
+    "roe_top_percentile": 64.71
+  },
+  "603728": {
+    "debt_ratio": 32.74,
+    "debt_percentile_lowest": 25.53,
+    "roe": 1.68,
+    "roe_top_percentile": 87.36
+  },
+  "000807": {
+    "debt_ratio": 23.21,
+    "debt_percentile_lowest": 15.27,
+    "roe": 13.61,
+    "roe_top_percentile": 15.14
+  },
+  "002558": {
+    "debt_ratio": 16.4,
+    "debt_percentile_lowest": 8.26,
+    "roe": 9.34,
+    "roe_top_percentile": 32.67
+  },
+  "601611": {
+    "debt_ratio": 81.15,
+    "debt_percentile_lowest": 92.87,
+    "roe": 3.32,
+    "roe_top_percentile": 79.22
+  },
+  "600362": {
+    "debt_ratio": 60.88,
+    "debt_percentile_lowest": 68.84,
+    "roe": 7.37,
+    "roe_top_percentile": 46.31
+  },
+  "300888": {
+    "debt_ratio": 33.87,
+    "debt_percentile_lowest": 27.28,
+    "roe": 6.37,
+    "roe_top_percentile": 55.57
+  },
+  "000997": {
+    "debt_ratio": 44.76,
+    "debt_percentile_lowest": 42.18,
+    "roe": 12.78,
+    "roe_top_percentile": 16.77
+  },
+  "000100": {
+    "debt_ratio": 67.58,
+    "debt_percentile_lowest": 79.6,
+    "roe": 5.0,
+    "roe_top_percentile": 67.21
+  },
+  "600515": {
+    "debt_ratio": 51.34,
+    "debt_percentile_lowest": 54.44,
+    "roe": 0.27,
+    "roe_top_percentile": 92.24
+  },
+  "600927": {
+    "debt_ratio": 81.41,
+    "debt_percentile_lowest": 93.12,
+    "roe": 3.71,
+    "roe_top_percentile": 76.85
+  },
+  "600985": {
+    "debt_ratio": 48.7,
+    "debt_percentile_lowest": 49.31,
+    "roe": 2.59,
+    "roe_top_percentile": 82.85
+  },
+  "600588": {
+    "debt_ratio": 58.29,
+    "debt_percentile_lowest": 65.21,
+    "roe": -18.87,
+    "roe_top_percentile": 99.62
+  },
+  "002223": {
+    "debt_ratio": 18.21,
+    "debt_percentile_lowest": 10.14,
+    "roe": 10.84,
+    "roe_top_percentile": 22.65
+  },
+  "601155": {
+    "debt_ratio": 72.0,
+    "debt_percentile_lowest": 83.48,
+    "roe": 1.57,
+    "roe_top_percentile": 87.61
+  },
+  "002142": {
+    "debt_ratio": 92.9,
+    "debt_percentile_lowest": 99.0,
+    "roe": 8.88,
+    "roe_top_percentile": 36.3
+  },
+  "000063": {
+    "debt_ratio": 64.88,
+    "debt_percentile_lowest": 75.72,
+    "roe": 7.09,
+    "roe_top_percentile": 50.19
+  },
+  "688819": {
+    "debt_ratio": 61.99,
+    "debt_percentile_lowest": 71.46,
+    "roe": 8.07,
+    "roe_top_percentile": 41.18
+  },
+  "688301": {
+    "debt_ratio": 46.41,
+    "debt_percentile_lowest": 45.93,
+    "roe": 7.74,
+    "roe_top_percentile": 43.68
+  },
+  "601877": {
+    "debt_ratio": 66.09,
+    "debt_percentile_lowest": 77.35,
+    "roe": 9.56,
+    "roe_top_percentile": 30.29
+  },
+  "600346": {
+    "debt_ratio": 76.41,
+    "debt_percentile_lowest": 87.73,
+    "roe": 7.77,
+    "roe_top_percentile": 43.43
+  },
+  "000060": {
+    "debt_ratio": 65.43,
+    "debt_percentile_lowest": 76.6,
+    "roe": 5.11,
+    "roe_top_percentile": 65.58
+  },
+  "002517": {
+    "debt_ratio": 22.43,
+    "debt_percentile_lowest": 14.39,
+    "roe": 15.5,
+    "roe_top_percentile": 10.14
+  },
+  "000630": {
+    "debt_ratio": 52.18,
+    "debt_percentile_lowest": 55.32,
+    "roe": 4.91,
+    "roe_top_percentile": 67.58
+  },
+  "600115": {
+    "debt_ratio": 84.86,
+    "debt_percentile_lowest": 95.24,
+    "roe": 5.01,
+    "roe_top_percentile": 67.08
+  },
+  "688318": {
+    "debt_ratio": 4.76,
+    "debt_percentile_lowest": 0.5,
+    "roe": 4.97,
+    "roe_top_percentile": 67.33
+  },
+  "600406": {
+    "debt_ratio": 43.18,
+    "debt_percentile_lowest": 39.17,
+    "roe": 9.86,
+    "roe_top_percentile": 27.91
+  },
+  "000951": {
+    "debt_ratio": 64.78,
+    "debt_percentile_lowest": 75.47,
+    "roe": 6.76,
+    "roe_top_percentile": 53.19
+  },
+  "002756": {
+    "debt_ratio": 11.52,
+    "debt_percentile_lowest": 4.01,
+    "roe": 4.25,
+    "roe_top_percentile": 72.09
+  },
+  "002261": {
+    "debt_ratio": 36.21,
+    "debt_percentile_lowest": 30.29,
+    "roe": 4.02,
+    "roe_top_percentile": 74.47
+  },
+  "688036": {
+    "debt_ratio": 57.72,
+    "debt_percentile_lowest": 64.83,
+    "roe": 10.67,
+    "roe_top_percentile": 23.15
+  },
+  "688188": {
+    "debt_ratio": 4.94,
+    "debt_percentile_lowest": 0.63,
+    "roe": 15.04,
+    "roe_top_percentile": 10.76
+  },
+  "301498": {
+    "debt_ratio": 18.78,
+    "debt_percentile_lowest": 11.51,
+    "roe": 11.46,
+    "roe_top_percentile": 20.53
+  },
+  "300748": {
+    "debt_ratio": 50.18,
+    "debt_percentile_lowest": 51.44,
+    "roe": 7.14,
+    "roe_top_percentile": 49.44
+  },
+  "601360": {
+    "debt_ratio": 22.64,
+    "debt_percentile_lowest": 14.64,
+    "roe": -0.42,
+    "roe_top_percentile": 93.74
+  },
+  "002465": {
+    "debt_ratio": 40.46,
+    "debt_percentile_lowest": 35.54,
+    "roe": -1.46,
+    "roe_top_percentile": 95.24
+  },
+  "000785": {
+    "debt_ratio": 53.51,
+    "debt_percentile_lowest": 57.82,
+    "roe": 1.93,
+    "roe_top_percentile": 85.98
+  },
+  "600999": {
+    "debt_ratio": 81.93,
+    "debt_percentile_lowest": 93.37,
+    "roe": 6.59,
+    "roe_top_percentile": 54.32
+  },
+  "688111": {
+    "debt_ratio": 27.08,
+    "debt_percentile_lowest": 19.4,
+    "roe": 9.72,
+    "roe_top_percentile": 29.16
+  },
+  "002065": {
+    "debt_ratio": 50.99,
+    "debt_percentile_lowest": 53.19,
+    "roe": 2.87,
+    "roe_top_percentile": 81.6
+  },
+  "605589": {
+    "debt_ratio": 34.39,
+    "debt_percentile_lowest": 28.16,
+    "roe": 7.4,
+    "roe_top_percentile": 45.56
+  },
+  "601899": {
+    "debt_ratio": 53.01,
+    "debt_percentile_lowest": 56.82,
+    "roe": 22.36,
+    "roe_top_percentile": 3.13
+  },
+  "002157": {
+    "debt_ratio": 47.5,
+    "debt_percentile_lowest": 47.43,
+    "roe": 0.07,
+    "roe_top_percentile": 92.74
+  },
+  "601727": {
+    "debt_ratio": 75.15,
+    "debt_percentile_lowest": 86.23,
+    "roe": 1.97,
+    "roe_top_percentile": 85.73
+  },
+  "688375": {
+    "debt_ratio": 20.88,
+    "debt_percentile_lowest": 13.02,
+    "roe": 3.99,
+    "roe_top_percentile": 74.97
+  },
+  "300676": {
+    "debt_ratio": 23.82,
+    "debt_percentile_lowest": 16.02,
+    "roe": -0.23,
+    "roe_top_percentile": 93.24
+  },
+  "000513": {
+    "debt_ratio": 37.37,
+    "debt_percentile_lowest": 31.66,
+    "roe": 12.56,
+    "roe_top_percentile": 17.4
+  },
+  "300058": {
+    "debt_ratio": 67.32,
+    "debt_percentile_lowest": 79.22,
+    "roe": 2.47,
+    "roe_top_percentile": 83.6
+  },
+  "600879": {
+    "debt_ratio": 49.99,
+    "debt_percentile_lowest": 51.06,
+    "roe": 1.01,
+    "roe_top_percentile": 88.99
+  },
+  "600536": {
+    "debt_ratio": 40.94,
+    "debt_percentile_lowest": 36.42,
+    "roe": -2.95,
+    "roe_top_percentile": 96.37
+  },
+  "300757": {
+    "debt_ratio": 53.49,
+    "debt_percentile_lowest": 57.7,
+    "roe": -4.49,
+    "roe_top_percentile": 97.0
+  },
+  "600909": {
+    "debt_ratio": 77.73,
+    "debt_percentile_lowest": 88.99,
+    "roe": 7.95,
+    "roe_top_percentile": 42.43
+  },
+  "688469": {
+    "debt_ratio": 42.24,
+    "debt_percentile_lowest": 38.17,
+    "roe": -3.5,
+    "roe_top_percentile": 96.5
+  },
+  "300759": {
+    "debt_ratio": 41.16,
+    "debt_percentile_lowest": 36.8,
+    "roe": 7.81,
+    "roe_top_percentile": 43.05
+  },
+  "601698": {
+    "debt_ratio": 12.56,
+    "debt_percentile_lowest": 4.88,
+    "roe": 1.8,
+    "roe_top_percentile": 86.61
+  },
+  "600685": {
+    "debt_ratio": 61.76,
+    "debt_percentile_lowest": 70.96,
+    "roe": 3.65,
+    "roe_top_percentile": 76.97
+  },
+  "688120": {
+    "debt_ratio": 42.44,
+    "debt_percentile_lowest": 38.42,
+    "roe": 10.99,
+    "roe_top_percentile": 22.15
+  },
+  "002244": {
+    "debt_ratio": 76.43,
+    "debt_percentile_lowest": 87.86,
+    "roe": 8.06,
+    "roe_top_percentile": 41.43
+  },
+  "300957": {
+    "debt_ratio": 24.15,
+    "debt_percentile_lowest": 16.65,
+    "roe": 4.47,
+    "roe_top_percentile": 70.84
+  },
+  "600967": {
+    "debt_ratio": 44.13,
+    "debt_percentile_lowest": 41.18,
+    "roe": 3.26,
+    "roe_top_percentile": 79.35
+  },
+  "000831": {
+    "debt_ratio": 14.04,
+    "debt_percentile_lowest": 6.38,
+    "roe": 3.98,
+    "roe_top_percentile": 75.22
+  },
+  "000975": {
+    "debt_ratio": 19.16,
+    "debt_percentile_lowest": 11.64,
+    "roe": 17.05,
+    "roe_top_percentile": 7.26
+  },
+  "000737": {
+    "debt_ratio": 65.81,
+    "debt_percentile_lowest": 76.85,
+    "roe": 10.35,
+    "roe_top_percentile": 24.78
+  },
+  "688114": {
+    "debt_ratio": 23.69,
+    "debt_percentile_lowest": 15.77,
+    "roe": -2.84,
+    "roe_top_percentile": 96.25
+  },
+  "600095": {
+    "debt_ratio": 72.49,
+    "debt_percentile_lowest": 84.11,
+    "roe": 3.61,
+    "roe_top_percentile": 77.35
+  },
+  "601399": {
+    "debt_ratio": 55.08,
+    "debt_percentile_lowest": 61.2,
+    "roe": 2.95,
+    "roe_top_percentile": 81.1
+  },
+  "688295": {
+    "debt_ratio": 50.31,
+    "debt_percentile_lowest": 52.07,
+    "roe": 1.34,
+    "roe_top_percentile": 88.11
+  },
+  "002402": {
+    "debt_ratio": 53.02,
+    "debt_percentile_lowest": 56.95,
+    "roe": 11.48,
+    "roe_top_percentile": 20.4
+  },
+  "688235": {
+    "debt_ratio": 45.75,
+    "debt_percentile_lowest": 44.18,
+    "roe": 3.88,
+    "roe_top_percentile": 76.22
+  },
+  "601012": {
+    "debt_ratio": 62.43,
+    "debt_percentile_lowest": 71.84,
+    "roe": -5.93,
+    "roe_top_percentile": 97.87
+  },
+  "000002": {
+    "debt_ratio": 73.51,
+    "debt_percentile_lowest": 85.23,
+    "roe": -15.94,
+    "roe_top_percentile": 99.5
+  },
+  "000596": {
+    "debt_ratio": 30.55,
+    "debt_percentile_lowest": 22.28,
+    "roe": 15.55,
+    "roe_top_percentile": 9.89
+  },
+  "688363": {
+    "debt_ratio": 16.29,
+    "debt_percentile_lowest": 8.14,
+    "roe": 3.57,
+    "roe_top_percentile": 77.47
+  },
+  "601106": {
+    "debt_ratio": 82.54,
+    "debt_percentile_lowest": 94.12,
+    "roe": -1.49,
+    "roe_top_percentile": 95.49
+  },
+  "002414": {
+    "debt_ratio": 34.23,
+    "debt_percentile_lowest": 27.91,
+    "roe": 8.4,
+    "roe_top_percentile": 38.92
+  },
+  "002602": {
+    "debt_ratio": 30.76,
+    "debt_percentile_lowest": 22.65,
+    "roe": 14.9,
+    "roe_top_percentile": 11.26
+  },
+  "600884": {
+    "debt_ratio": 48.93,
+    "debt_percentile_lowest": 49.56,
+    "roe": 1.29,
+    "roe_top_percentile": 88.36
+  },
+  "601888": {
+    "debt_ratio": 18.34,
+    "debt_percentile_lowest": 10.51,
+    "roe": 5.48,
+    "roe_top_percentile": 62.45
+  },
+  "300803": {
+    "debt_ratio": 81.08,
+    "debt_percentile_lowest": 92.62,
+    "roe": 4.3,
+    "roe_top_percentile": 71.71
+  },
+  "002683": {
+    "debt_ratio": 53.67,
+    "debt_percentile_lowest": 58.07,
+    "roe": 9.8,
+    "roe_top_percentile": 28.41
+  },
+  "600438": {
+    "debt_ratio": 71.95,
+    "debt_percentile_lowest": 83.35,
+    "roe": -12.06,
+    "roe_top_percentile": 99.0
+  },
+  "688563": {
+    "debt_ratio": 12.2,
+    "debt_percentile_lowest": 4.38,
+    "roe": 3.8,
+    "roe_top_percentile": 76.47
+  },
+  "002266": {
+    "debt_ratio": 55.21,
+    "debt_percentile_lowest": 61.58,
+    "roe": 6.29,
+    "roe_top_percentile": 56.2
+  },
+  "300395": {
+    "debt_ratio": 20.51,
+    "debt_percentile_lowest": 12.52,
+    "roe": 7.33,
+    "roe_top_percentile": 46.81
+  },
+  "002600": {
+    "debt_ratio": 55.03,
+    "debt_percentile_lowest": 61.08,
+    "roe": 8.37,
+    "roe_top_percentile": 39.17
+  },
+  "600171": {
+    "debt_ratio": 12.88,
+    "debt_percentile_lowest": 5.51,
+    "roe": 4.55,
+    "roe_top_percentile": 69.96
+  },
+  "301358": {
+    "debt_ratio": 66.66,
+    "debt_percentile_lowest": 78.47,
+    "roe": 5.25,
+    "roe_top_percentile": 64.71
+  },
+  "688347": {
+    "debt_ratio": 28.36,
+    "debt_percentile_lowest": 20.15,
+    "roe": 0.56,
+    "roe_top_percentile": 90.74
+  },
+  "300339": {
+    "debt_ratio": 38.64,
+    "debt_percentile_lowest": 33.04,
+    "roe": 2.18,
+    "roe_top_percentile": 84.73
+  },
+  "002179": {
+    "debt_ratio": 38.75,
+    "debt_percentile_lowest": 33.29,
+    "roe": 7.31,
+    "roe_top_percentile": 47.06
+  },
+  "603699": {
+    "debt_ratio": 58.05,
+    "debt_percentile_lowest": 65.08,
+    "roe": 26.67,
+    "roe_top_percentile": 1.5
+  },
+  "600378": {
+    "debt_ratio": 39.69,
+    "debt_percentile_lowest": 34.79,
+    "roe": 6.84,
+    "roe_top_percentile": 52.57
+  },
+  "002831": {
+    "debt_ratio": 47.59,
+    "debt_percentile_lowest": 47.81,
+    "roe": 10.5,
+    "roe_top_percentile": 24.03
+  },
+  "300012": {
+    "debt_ratio": 21.08,
+    "debt_percentile_lowest": 13.39,
+    "roe": 10.75,
+    "roe_top_percentile": 23.03
+  },
+  "688702": {
+    "debt_ratio": 11.85,
+    "debt_percentile_lowest": 4.13,
+    "roe": 0.39,
+    "roe_top_percentile": 91.49
+  },
+  "000887": {
+    "debt_ratio": 46.34,
+    "debt_percentile_lowest": 45.56,
+    "roe": 9.26,
+    "roe_top_percentile": 33.42
+  },
+  "300383": {
+    "debt_ratio": 38.09,
+    "debt_percentile_lowest": 32.17,
+    "roe": 1.13,
+    "roe_top_percentile": 88.61
+  },
+  "601058": {
+    "debt_ratio": 50.26,
+    "debt_percentile_lowest": 51.81,
+    "roe": 13.63,
+    "roe_top_percentile": 15.02
+  },
+  "002203": {
+    "debt_ratio": 59.61,
+    "debt_percentile_lowest": 66.96,
+    "roe": 5.51,
+    "roe_top_percentile": 62.08
+  },
+  "002028": {
+    "debt_ratio": 45.94,
+    "debt_percentile_lowest": 44.93,
+    "roe": 15.16,
+    "roe_top_percentile": 10.64
+  },
+  "600497": {
+    "debt_ratio": 25.8,
+    "debt_percentile_lowest": 18.4,
+    "roe": 7.9,
+    "roe_top_percentile": 42.68
+  },
+  "688223": {
+    "debt_ratio": 74.48,
+    "debt_percentile_lowest": 85.61,
+    "roe": -13.81,
+    "roe_top_percentile": 99.12
+  },
+  "600482": {
+    "debt_ratio": 53.8,
+    "debt_percentile_lowest": 58.57,
+    "roe": 3.01,
+    "roe_top_percentile": 80.73
+  },
+  "003031": {
+    "debt_ratio": 18.35,
+    "debt_percentile_lowest": 10.64,
+    "roe": 7.22,
+    "roe_top_percentile": 48.69
+  },
+  "002130": {
+    "debt_ratio": 44.73,
+    "debt_percentile_lowest": 42.05,
+    "roe": 13.31,
+    "roe_top_percentile": 16.02
+  },
+  "301377": {
+    "debt_ratio": 34.45,
+    "debt_percentile_lowest": 28.29,
+    "roe": 10.62,
+    "roe_top_percentile": 23.53
+  },
+  "300390": {
+    "debt_ratio": 26.4,
+    "debt_percentile_lowest": 18.52,
+    "roe": 0.9,
+    "roe_top_percentile": 89.74
+  },
+  "300476": {
+    "debt_ratio": 50.44,
+    "debt_percentile_lowest": 52.19,
+    "roe": 21.39,
+    "roe_top_percentile": 3.75
+  },
+  "688343": {
+    "debt_ratio": 31.63,
+    "debt_percentile_lowest": 23.78,
+    "roe": -7.68,
+    "roe_top_percentile": 98.37
+  },
+  "688192": {
+    "debt_ratio": 51.15,
+    "debt_percentile_lowest": 53.44,
+    "roe": -40.26,
+    "roe_top_percentile": 100.0
+  },
+  "300122": {
+    "debt_ratio": 36.42,
+    "debt_percentile_lowest": 30.41,
+    "roe": -4.54,
+    "roe_top_percentile": 97.12
+  },
+  "603259": {
+    "debt_ratio": 24.45,
+    "debt_percentile_lowest": 16.9,
+    "roe": 17.02,
+    "roe_top_percentile": 7.38
+  },
+  "601212": {
+    "debt_ratio": 65.91,
+    "debt_percentile_lowest": 77.1,
+    "roe": -1.39,
+    "roe_top_percentile": 94.87
+  },
+  "688599": {
+    "debt_ratio": 77.99,
+    "debt_percentile_lowest": 89.49,
+    "roe": -19.16,
+    "roe_top_percentile": 99.75
+  },
+  "301269": {
+    "debt_ratio": 8.0,
+    "debt_percentile_lowest": 1.38,
+    "roe": 0.17,
+    "roe_top_percentile": 92.62
+  },
+  "688615": {
+    "debt_ratio": 23.14,
+    "debt_percentile_lowest": 15.14,
+    "roe": 12.51,
+    "roe_top_percentile": 17.52
+  },
+  "002466": {
+    "debt_ratio": 30.5,
+    "debt_percentile_lowest": 22.03,
+    "roe": 0.42,
+    "roe_top_percentile": 91.36
+  },
+  "300661": {
+    "debt_ratio": 22.41,
+    "debt_percentile_lowest": 14.27,
+    "roe": 7.0,
+    "roe_top_percentile": 51.31
+  },
+  "603392": {
+    "debt_ratio": 14.6,
+    "debt_percentile_lowest": 6.88,
+    "roe": -1.43,
+    "roe_top_percentile": 95.12
+  },
+  "688561": {
+    "debt_ratio": 44.55,
+    "debt_percentile_lowest": 41.93,
+    "roe": -7.58,
+    "roe_top_percentile": 98.25
+  },
+  "002236": {
+    "debt_ratio": 25.16,
+    "debt_percentile_lowest": 17.77,
+    "roe": 9.25,
+    "roe_top_percentile": 33.54
+  },
+  "600489": {
+    "debt_ratio": 45.19,
+    "debt_percentile_lowest": 43.18,
+    "roe": 12.6,
+    "roe_top_percentile": 17.27
+  },
+  "000967": {
+    "debt_ratio": 46.7,
+    "debt_percentile_lowest": 46.18,
+    "roe": 2.72,
+    "roe_top_percentile": 82.23
+  },
+  "600160": {
+    "debt_ratio": 32.97,
+    "debt_percentile_lowest": 25.91,
+    "roe": 15.9,
+    "roe_top_percentile": 8.89
+  },
+  "301165": {
+    "debt_ratio": 47.15,
+    "debt_percentile_lowest": 47.06,
+    "roe": 13.72,
+    "roe_top_percentile": 14.77
+  },
+  "603786": {
+    "debt_ratio": 32.12,
+    "debt_percentile_lowest": 24.03,
+    "roe": 11.87,
+    "roe_top_percentile": 19.4
+  },
+  "600711": {
+    "debt_ratio": 55.12,
+    "debt_percentile_lowest": 61.45,
+    "roe": 10.08,
+    "roe_top_percentile": 26.66
+  },
+  "603501": {
+    "debt_ratio": 37.34,
+    "debt_percentile_lowest": 31.41,
+    "roe": 11.59,
+    "roe_top_percentile": 20.03
+  },
+  "600606": {
+    "debt_ratio": 89.52,
+    "debt_percentile_lowest": 95.74,
+    "roe": -11.68,
+    "roe_top_percentile": 98.87
+  },
+  "603596": {
+    "debt_ratio": 51.29,
+    "debt_percentile_lowest": 54.19,
+    "roe": 11.82,
+    "roe_top_percentile": 19.52
+  },
+  "688336": {
+    "debt_ratio": 33.51,
+    "debt_percentile_lowest": 26.41,
+    "roe": 6.76,
+    "roe_top_percentile": 53.19
+  },
+  "002460": {
+    "debt_ratio": 57.59,
+    "debt_percentile_lowest": 64.46,
+    "roe": 0.06,
+    "roe_top_percentile": 92.87
+  },
+  "002056": {
+    "debt_ratio": 57.97,
+    "debt_percentile_lowest": 64.96,
+    "roe": 14.17,
+    "roe_top_percentile": 13.64
+  },
+  "600521": {
+    "debt_ratio": 54.62,
+    "debt_percentile_lowest": 60.58,
+    "roe": 4.0,
+    "roe_top_percentile": 74.84
+  },
+  "300474": {
+    "debt_ratio": 10.32,
+    "debt_percentile_lowest": 3.0,
+    "roe": -1.04,
+    "roe_top_percentile": 94.49
+  },
+  "600392": {
+    "debt_ratio": 32.59,
+    "debt_percentile_lowest": 25.03,
+    "roe": 5.92,
+    "roe_top_percentile": 58.7
+  },
+  "300014": {
+    "debt_ratio": 63.47,
+    "debt_percentile_lowest": 73.84,
+    "roe": 7.06,
+    "roe_top_percentile": 50.81
+  },
+  "603737": {
+    "debt_ratio": 75.79,
+    "debt_percentile_lowest": 86.73,
+    "roe": 22.89,
+    "roe_top_percentile": 2.75
+  },
+  "688065": {
+    "debt_ratio": 9.5,
+    "debt_percentile_lowest": 2.25,
+    "roe": 2.56,
+    "roe_top_percentile": 82.98
+  },
+  "300274": {
+    "debt_ratio": 60.06,
+    "debt_percentile_lowest": 67.33,
+    "roe": 26.42,
+    "roe_top_percentile": 1.63
+  },
+  "600875": {
+    "debt_ratio": 71.27,
+    "debt_percentile_lowest": 82.85,
+    "roe": 6.67,
+    "roe_top_percentile": 53.82
+  },
+  "002318": {
+    "debt_ratio": 37.4,
+    "debt_percentile_lowest": 31.79,
+    "roe": 15.47,
+    "roe_top_percentile": 10.26
+  },
+  "300972": {
+    "debt_ratio": 66.35,
+    "debt_percentile_lowest": 77.97,
+    "roe": 41.87,
+    "roe_top_percentile": 0.63
+  },
+  "603260": {
+    "debt_ratio": 62.89,
+    "debt_percentile_lowest": 72.97,
+    "roe": -1.0,
+    "roe_top_percentile": 94.37
+  },
+  "300024": {
+    "debt_ratio": 61.76,
+    "debt_percentile_lowest": 70.96,
+    "roe": -3.71,
+    "roe_top_percentile": 96.62
+  },
+  "601238": {
+    "debt_ratio": 45.32,
+    "debt_percentile_lowest": 43.55,
+    "roe": -3.9,
+    "roe_top_percentile": 96.75
+  },
+  "603993": {
+    "debt_ratio": 48.57,
+    "debt_percentile_lowest": 49.06,
+    "roe": 18.15,
+    "roe_top_percentile": 6.51
+  },
+  "601689": {
+    "debt_ratio": 44.05,
+    "debt_percentile_lowest": 41.05,
+    "roe": 8.45,
+    "roe_top_percentile": 38.55
+  },
+  "600183": {
+    "debt_ratio": 45.39,
+    "debt_percentile_lowest": 43.68,
+    "roe": 15.73,
+    "roe_top_percentile": 9.26
+  },
+  "300433": {
+    "debt_ratio": 35.47,
+    "debt_percentile_lowest": 29.29,
+    "roe": 5.28,
+    "roe_top_percentile": 64.33
+  },
+  "002493": {
+    "debt_ratio": 75.45,
+    "debt_percentile_lowest": 86.48,
+    "roe": 2.03,
+    "roe_top_percentile": 85.61
+  },
+  "600312": {
+    "debt_ratio": 47.71,
+    "debt_percentile_lowest": 48.06,
+    "roe": 8.63,
+    "roe_top_percentile": 37.42
+  },
+  "688728": {
+    "debt_ratio": 66.66,
+    "debt_percentile_lowest": 78.47,
+    "roe": 0.64,
+    "roe_top_percentile": 90.24
+  },
+  "000062": {
+    "debt_ratio": 53.25,
+    "debt_percentile_lowest": 57.2,
+    "roe": 5.25,
+    "roe_top_percentile": 64.71
+  },
+  "688472": {
+    "debt_ratio": 65.96,
+    "debt_percentile_lowest": 77.22,
+    "roe": 4.21,
+    "roe_top_percentile": 72.47
+  },
+  "300763": {
+    "debt_ratio": 54.48,
+    "debt_percentile_lowest": 60.2,
+    "roe": 9.5,
+    "roe_top_percentile": 31.04
+  },
+  "688180": {
+    "debt_ratio": 46.14,
+    "debt_percentile_lowest": 45.06,
+    "roe": -9.58,
+    "roe_top_percentile": 98.62
+  },
+  "688266": {
+    "debt_ratio": 61.87,
+    "debt_percentile_lowest": 71.34,
+    "roe": -8.13,
+    "roe_top_percentile": 98.5
+  },
+  "603486": {
+    "debt_ratio": 47.18,
+    "debt_percentile_lowest": 47.18,
+    "roe": 16.27,
+    "roe_top_percentile": 8.51
+  },
+  "600089": {
+    "debt_ratio": 56.13,
+    "debt_percentile_lowest": 62.7,
+    "roe": 7.38,
+    "roe_top_percentile": 46.06
+  },
+  "600141": {
+    "debt_ratio": 52.98,
+    "debt_percentile_lowest": 56.7,
+    "roe": 6.03,
+    "roe_top_percentile": 58.2
+  },
+  "002230": {
+    "debt_ratio": 56.41,
+    "debt_percentile_lowest": 63.33,
+    "roe": -0.37,
+    "roe_top_percentile": 93.62
+  },
+  "300408": {
+    "debt_ratio": 17.24,
+    "debt_percentile_lowest": 9.01,
+    "roe": 9.33,
+    "roe_top_percentile": 32.92
+  },
+  "002429": {
+    "debt_ratio": 39.46,
+    "debt_percentile_lowest": 34.54,
+    "roe": 6.1,
+    "roe_top_percentile": 57.82
+  },
+  "600499": {
+    "debt_ratio": 47.58,
+    "debt_percentile_lowest": 47.68,
+    "roe": 9.14,
+    "roe_top_percentile": 34.67
+  },
+  "300548": {
+    "debt_ratio": 31.28,
+    "debt_percentile_lowest": 23.15,
+    "roe": 13.36,
+    "roe_top_percentile": 15.77
+  },
+  "603799": {
+    "debt_ratio": 59.44,
+    "debt_percentile_lowest": 66.58,
+    "roe": 8.84,
+    "roe_top_percentile": 36.55
+  },
+  "002738": {
+    "debt_ratio": 32.35,
+    "debt_percentile_lowest": 24.16,
+    "roe": 1.7,
+    "roe_top_percentile": 87.11
+  },
+  "300223": {
+    "debt_ratio": 8.22,
+    "debt_percentile_lowest": 1.75,
+    "roe": 2.06,
+    "roe_top_percentile": 85.36
+  },
+  "002049": {
+    "debt_ratio": 27.02,
+    "debt_percentile_lowest": 19.15,
+    "roe": 9.49,
+    "roe_top_percentile": 31.16
+  },
+  "300735": {
+    "debt_ratio": 44.35,
+    "debt_percentile_lowest": 41.68,
+    "roe": 4.03,
+    "roe_top_percentile": 74.34
+  },
+  "600584": {
+    "debt_ratio": 43.1,
+    "debt_percentile_lowest": 39.05,
+    "roe": 3.39,
+    "roe_top_percentile": 78.47
+  },
+  "300866": {
+    "debt_ratio": 49.52,
+    "debt_percentile_lowest": 50.31,
+    "roe": 19.54,
+    "roe_top_percentile": 5.01
+  },
+  "600988": {
+    "debt_ratio": 33.85,
+    "debt_percentile_lowest": 27.16,
+    "roe": 16.44,
+    "roe_top_percentile": 8.26
+  },
+  "300136": {
+    "debt_ratio": 43.43,
+    "debt_percentile_lowest": 39.67,
+    "roe": 6.34,
+    "roe_top_percentile": 55.94
+  },
+  "603379": {
+    "debt_ratio": 17.43,
+    "debt_percentile_lowest": 9.39,
+    "roe": 20.9,
+    "roe_top_percentile": 3.88
+  },
+  "603290": {
+    "debt_ratio": 33.94,
+    "debt_percentile_lowest": 27.66,
+    "roe": 5.52,
+    "roe_top_percentile": 61.95
+  },
+  "002432": {
+    "debt_ratio": 22.64,
+    "debt_percentile_lowest": 14.64,
+    "roe": 7.16,
+    "roe_top_percentile": 49.19
+  },
+  "600233": {
+    "debt_ratio": 34.48,
+    "debt_percentile_lowest": 28.41,
+    "roe": 8.62,
+    "roe_top_percentile": 37.67
+  },
+  "601601": {
+    "debt_ratio": 89.74,
+    "debt_percentile_lowest": 95.87,
+    "roe": 16.08,
+    "roe_top_percentile": 8.76
+  },
+  "603119": {
+    "debt_ratio": 34.77,
+    "debt_percentile_lowest": 28.91,
+    "roe": 10.38,
+    "roe_top_percentile": 24.66
+  },
+  "300953": {
+    "debt_ratio": 64.43,
+    "debt_percentile_lowest": 74.97,
+    "roe": 9.63,
+    "roe_top_percentile": 30.04
+  },
+  "688047": {
+    "debt_ratio": 18.43,
+    "debt_percentile_lowest": 10.89,
+    "roe": -15.41,
+    "roe_top_percentile": 99.25
+  },
+  "002074": {
+    "debt_ratio": 71.72,
+    "debt_percentile_lowest": 83.23,
+    "roe": 8.9,
+    "roe_top_percentile": 36.17
+  },
+  "688082": {
+    "debt_ratio": 27.08,
+    "debt_percentile_lowest": 19.4,
+    "roe": 9.53,
+    "roe_top_percentile": 30.66
+  },
+  "688099": {
+    "debt_ratio": 13.71,
+    "debt_percentile_lowest": 5.88,
+    "roe": 9.73,
+    "roe_top_percentile": 28.91
+  },
+  "002475": {
+    "debt_ratio": 67.01,
+    "debt_percentile_lowest": 78.72,
+    "roe": 14.35,
+    "roe_top_percentile": 12.77
+  },
+  "300724": {
+    "debt_ratio": 50.1,
+    "debt_percentile_lowest": 51.19,
+    "roe": 20.12,
+    "roe_top_percentile": 4.38
+  },
+  "300316": {
+    "debt_ratio": 33.57,
+    "debt_percentile_lowest": 26.66,
+    "roe": 5.16,
+    "roe_top_percentile": 65.21
+  },
+  "600150": {
+    "debt_ratio": 63.88,
+    "debt_percentile_lowest": 74.72,
+    "roe": 4.15,
+    "roe_top_percentile": 73.34
+  },
+  "688172": {
+    "debt_ratio": 12.73,
+    "debt_percentile_lowest": 5.13,
+    "roe": -0.07,
+    "roe_top_percentile": 93.12
+  },
+  "688582": {
+    "debt_ratio": 3.13,
+    "debt_percentile_lowest": 0.13,
+    "roe": 9.84,
+    "roe_top_percentile": 28.16
+  },
+  "601233": {
+    "debt_ratio": 66.3,
+    "debt_percentile_lowest": 77.72,
+    "roe": 4.09,
+    "roe_top_percentile": 73.72
+  },
+  "600663": {
+    "debt_ratio": 70.03,
+    "debt_percentile_lowest": 81.98,
+    "roe": 4.19,
+    "roe_top_percentile": 72.84
+  },
+  "003022": {
+    "debt_ratio": 64.84,
+    "debt_percentile_lowest": 75.59,
+    "roe": 3.15,
+    "roe_top_percentile": 79.97
+  },
+  "688052": {
+    "debt_ratio": 23.48,
+    "debt_percentile_lowest": 15.39,
+    "roe": -2.39,
+    "roe_top_percentile": 95.74
+  },
+  "001386": {
+    "debt_ratio": 28.32,
+    "debt_percentile_lowest": 20.03,
+    "roe": 9.91,
+    "roe_top_percentile": 27.66
+  },
+  "688568": {
+    "debt_ratio": 45.1,
+    "debt_percentile_lowest": 42.8,
+    "roe": 3.79,
+    "roe_top_percentile": 76.6
+  },
+  "601112": {
+    "debt_ratio": 69.52,
+    "debt_percentile_lowest": 81.48,
+    "roe": 16.91,
+    "roe_top_percentile": 7.51
+  },
+  "002273": {
+    "debt_ratio": 18.62,
+    "debt_percentile_lowest": 11.39,
+    "roe": 10.26,
+    "roe_top_percentile": 25.66
+  },
+  "600166": {
+    "debt_ratio": 72.46,
+    "debt_percentile_lowest": 83.98,
+    "roe": 7.24,
+    "roe_top_percentile": 48.44
+  },
+  "688772": {
+    "debt_ratio": 68.85,
+    "debt_percentile_lowest": 80.98,
+    "roe": 5.14,
+    "roe_top_percentile": 65.33
+  },
+  "601628": {
+    "debt_ratio": 91.39,
+    "debt_percentile_lowest": 96.75,
+    "roe": 26.81,
+    "roe_top_percentile": 1.38
+  },
+  "300017": {
+    "debt_ratio": 15.23,
+    "debt_percentile_lowest": 7.51,
+    "roe": 6.08,
+    "roe_top_percentile": 57.95
+  },
+  "688019": {
+    "debt_ratio": 30.16,
+    "debt_percentile_lowest": 21.65,
+    "roe": 18.24,
+    "roe_top_percentile": 6.26
+  },
+  "002241": {
+    "debt_ratio": 61.36,
+    "debt_percentile_lowest": 70.34,
+    "roe": 7.25,
+    "roe_top_percentile": 48.31
+  },
+  "688396": {
+    "debt_ratio": 17.62,
+    "debt_percentile_lowest": 9.76,
+    "roe": 2.3,
+    "roe_top_percentile": 84.23
+  },
+  "688234": {
+    "debt_ratio": 23.89,
+    "debt_percentile_lowest": 16.15,
+    "roe": 0.02,
+    "roe_top_percentile": 92.99
+  },
+  "600352": {
+    "debt_ratio": 51.18,
+    "debt_percentile_lowest": 53.69,
+    "roe": 4.09,
+    "roe_top_percentile": 73.72
+  },
+  "300285": {
+    "debt_ratio": 21.41,
+    "debt_percentile_lowest": 13.64,
+    "roe": 6.98,
+    "roe_top_percentile": 51.69
+  },
+  "002155": {
+    "debt_ratio": 15.16,
+    "debt_percentile_lowest": 7.38,
+    "roe": 13.48,
+    "roe_top_percentile": 15.27
+  },
+  "600118": {
+    "debt_ratio": 43.53,
+    "debt_percentile_lowest": 40.05,
+    "roe": 0.23,
+    "roe_top_percentile": 92.37
+  },
+  "603688": {
+    "debt_ratio": 4.52,
+    "debt_percentile_lowest": 0.38,
+    "roe": 2.33,
+    "roe_top_percentile": 84.11
+  },
+  "301236": {
+    "debt_ratio": 60.64,
+    "debt_percentile_lowest": 68.34,
+    "roe": 0.95,
+    "roe_top_percentile": 89.11
+  },
+  "601665": {
+    "debt_ratio": 93.22,
+    "debt_percentile_lowest": 99.25,
+    "roe": 7.53,
+    "roe_top_percentile": 44.56
+  },
+  "000725": {
+    "debt_ratio": 52.43,
+    "debt_percentile_lowest": 55.57,
+    "roe": 3.44,
+    "roe_top_percentile": 78.1
+  },
+  "003021": {
+    "debt_ratio": 19.58,
+    "debt_percentile_lowest": 11.89,
+    "roe": 5.32,
+    "roe_top_percentile": 64.21
+  },
+  "001389": {
+    "debt_ratio": 46.34,
+    "debt_percentile_lowest": 45.56,
+    "roe": 19.92,
+    "roe_top_percentile": 4.51
+  },
+  "002472": {
+    "debt_ratio": 44.92,
+    "debt_percentile_lowest": 42.68,
+    "roe": 9.34,
+    "roe_top_percentile": 32.67
+  },
+  "300124": {
+    "debt_ratio": 46.76,
+    "debt_percentile_lowest": 46.43,
+    "roe": 12.38,
+    "roe_top_percentile": 18.02
+  },
+  "300073": {
+    "debt_ratio": 23.68,
+    "debt_percentile_lowest": 15.64,
+    "roe": 3.45,
+    "roe_top_percentile": 77.97
+  },
+  "603659": {
+    "debt_ratio": 54.36,
+    "debt_percentile_lowest": 59.7,
+    "roe": 8.61,
+    "roe_top_percentile": 37.8
+  },
+  "600066": {
+    "debt_ratio": 56.99,
+    "debt_percentile_lowest": 63.95,
+    "roe": 24.54,
+    "roe_top_percentile": 2.5
+  },
+  "688017": {
+    "debt_ratio": 9.83,
+    "debt_percentile_lowest": 2.63,
+    "roe": 2.67,
+    "roe_top_percentile": 82.35
+  },
+  "000657": {
+    "debt_ratio": 48.62,
+    "debt_percentile_lowest": 49.19,
+    "roe": 9.2,
+    "roe_top_percentile": 34.29
+  },
+  "601179": {
+    "debt_ratio": 46.26,
+    "debt_percentile_lowest": 45.18,
+    "roe": 4.15,
+    "roe_top_percentile": 73.34
+  },
+  "000021": {
+    "debt_ratio": 42.49,
+    "debt_percentile_lowest": 38.67,
+    "roe": 5.93,
+    "roe_top_percentile": 58.57
+  },
+  "688331": {
+    "debt_ratio": 61.18,
+    "debt_percentile_lowest": 69.71,
+    "roe": -23.74,
+    "roe_top_percentile": 99.87
+  },
+  "002938": {
+    "debt_ratio": 31.42,
+    "debt_percentile_lowest": 23.53,
+    "roe": 7.37,
+    "roe_top_percentile": 46.31
+  },
+  "300115": {
+    "debt_ratio": 61.3,
+    "debt_percentile_lowest": 70.09,
+    "roe": 5.65,
+    "roe_top_percentile": 60.95
+  },
+  "688278": {
+    "debt_ratio": 20.52,
+    "debt_percentile_lowest": 12.64,
+    "roe": 22.14,
+    "roe_top_percentile": 3.25
+  },
+  "688200": {
+    "debt_ratio": 7.21,
+    "debt_percentile_lowest": 0.88,
+    "roe": 9.97,
+    "roe_top_percentile": 27.41
+  },
+  "002281": {
+    "debt_ratio": 39.94,
+    "debt_percentile_lowest": 35.17,
+    "roe": 7.35,
+    "roe_top_percentile": 46.43
+  },
+  "688981": {
+    "debt_ratio": 33.08,
+    "debt_percentile_lowest": 26.03,
+    "roe": 2.53,
+    "roe_top_percentile": 83.23
+  },
+  "001280": {
+    "debt_ratio": 51.9,
+    "debt_percentile_lowest": 54.82,
+    "roe": 9.96,
+    "roe_top_percentile": 27.53
+  },
+  "301200": {
+    "debt_ratio": 38.58,
+    "debt_percentile_lowest": 32.92,
+    "roe": 8.73,
+    "roe_top_percentile": 37.17
+  },
+  "600801": {
+    "debt_ratio": 53.22,
+    "debt_percentile_lowest": 57.07,
+    "roe": 6.35,
+    "roe_top_percentile": 55.82
+  },
+  "601336": {
+    "debt_ratio": 94.52,
+    "debt_percentile_lowest": 99.87,
+    "roe": 32.69,
+    "roe_top_percentile": 0.88
+  },
+  "688709": {
+    "debt_ratio": 23.68,
+    "debt_percentile_lowest": 15.64,
+    "roe": 2.18,
+    "roe_top_percentile": 84.73
+  },
+  "600460": {
+    "debt_ratio": 48.97,
+    "debt_percentile_lowest": 49.69,
+    "roe": 2.92,
+    "roe_top_percentile": 81.23
+  },
+  "600143": {
+    "debt_ratio": 66.32,
+    "debt_percentile_lowest": 77.85,
+    "roe": 5.58,
+    "roe_top_percentile": 61.45
+  },
+  "605358": {
+    "debt_ratio": 57.68,
+    "debt_percentile_lowest": 64.71,
+    "roe": -1.49,
+    "roe_top_percentile": 95.49
+  },
+  "002837": {
+    "debt_ratio": 53.9,
+    "debt_percentile_lowest": 58.95,
+    "roe": 12.05,
+    "roe_top_percentile": 18.65
+  },
+  "600111": {
+    "debt_ratio": 36.82,
+    "debt_percentile_lowest": 30.79,
+    "roe": 6.45,
+    "roe_top_percentile": 55.07
+  },
+  "000338": {
+    "debt_ratio": 63.87,
+    "debt_percentile_lowest": 74.59,
+    "roe": 9.44,
+    "roe_top_percentile": 31.54
+  },
+  "601869": {
+    "debt_ratio": 53.61,
+    "debt_percentile_lowest": 57.95,
+    "roe": 3.97,
+    "roe_top_percentile": 75.34
+  },
+  "002050": {
+    "debt_ratio": 34.25,
+    "debt_percentile_lowest": 28.04,
+    "roe": 10.25,
+    "roe_top_percentile": 25.78
+  },
+  "001309": {
+    "debt_ratio": 73.28,
+    "debt_percentile_lowest": 84.98,
+    "roe": -1.11,
+    "roe_top_percentile": 94.62
+  },
+  "601615": {
+    "debt_ratio": 69.98,
+    "debt_percentile_lowest": 81.85,
+    "roe": 2.9,
+    "roe_top_percentile": 81.35
+  },
+  "002920": {
+    "debt_ratio": 45.73,
+    "debt_percentile_lowest": 44.06,
+    "roe": 12.21,
+    "roe_top_percentile": 18.4
+  },
+  "688126": {
+    "debt_ratio": 42.49,
+    "debt_percentile_lowest": 38.67,
+    "roe": -5.59,
+    "roe_top_percentile": 97.75
+  },
+  "300857": {
+    "debt_ratio": 78.33,
+    "debt_percentile_lowest": 89.86,
+    "roe": 17.76,
+    "roe_top_percentile": 6.88
+  },
+  "300718": {
+    "debt_ratio": 15.26,
+    "debt_percentile_lowest": 7.63,
+    "roe": 11.21,
+    "roe_top_percentile": 21.28
+  },
+  "600131": {
+    "debt_ratio": 54.19,
+    "debt_percentile_lowest": 59.45,
+    "roe": 5.63,
+    "roe_top_percentile": 61.33
+  },
+  "600547": {
+    "debt_ratio": 62.93,
+    "debt_percentile_lowest": 73.09,
+    "roe": 8.9,
+    "roe_top_percentile": 36.17
+  },
+  "000034": {
+    "debt_ratio": 76.37,
+    "debt_percentile_lowest": 87.36,
+    "roe": 6.03,
+    "roe_top_percentile": 58.2
+  },
+  "002409": {
+    "debt_ratio": 40.42,
+    "debt_percentile_lowest": 35.29,
+    "roe": 10.19,
+    "roe_top_percentile": 26.28
+  },
+  "600522": {
+    "debt_ratio": 40.49,
+    "debt_percentile_lowest": 35.67,
+    "roe": 6.39,
+    "roe_top_percentile": 55.44
+  },
+  "301297": {
+    "debt_ratio": 21.96,
+    "debt_percentile_lowest": 14.02,
+    "roe": 4.0,
+    "roe_top_percentile": 74.84
+  },
+  "603606": {
+    "debt_ratio": 45.13,
+    "debt_percentile_lowest": 42.93,
+    "roe": 11.92,
+    "roe_top_percentile": 19.15
+  },
+  "300346": {
+    "debt_ratio": 37.3,
+    "debt_percentile_lowest": 31.29,
+    "roe": 8.74,
+    "roe_top_percentile": 36.8
+  },
+  "002625": {
+    "debt_ratio": 16.12,
+    "debt_percentile_lowest": 7.88,
+    "roe": 6.35,
+    "roe_top_percentile": 55.82
+  },
+  "300442": {
+    "debt_ratio": 62.53,
+    "debt_percentile_lowest": 72.09,
+    "roe": 34.73,
+    "roe_top_percentile": 0.75
+  },
+  "688411": {
+    "debt_ratio": 68.17,
+    "debt_percentile_lowest": 80.48,
+    "roe": 13.9,
+    "roe_top_percentile": 14.27
+  },
+  "000559": {
+    "debt_ratio": 61.02,
+    "debt_percentile_lowest": 69.21,
+    "roe": 8.23,
+    "roe_top_percentile": 39.8
+  },
+  "000893": {
+    "debt_ratio": 32.61,
+    "debt_percentile_lowest": 25.28,
+    "roe": 10.44,
+    "roe_top_percentile": 24.41
+  },
+  "002185": {
+    "debt_ratio": 50.7,
+    "debt_percentile_lowest": 52.69,
+    "roe": 3.1,
+    "roe_top_percentile": 80.23
+  },
+  "688777": {
+    "debt_ratio": 44.0,
+    "debt_percentile_lowest": 40.8,
+    "roe": 4.23,
+    "roe_top_percentile": 72.22
+  },
+  "688498": {
+    "debt_ratio": 9.08,
+    "debt_percentile_lowest": 2.0,
+    "roe": 4.88,
+    "roe_top_percentile": 67.96
+  },
+  "603225": {
+    "debt_ratio": 70.29,
+    "debt_percentile_lowest": 82.35,
+    "roe": 4.88,
+    "roe_top_percentile": 67.96
+  },
+  "603175": {
+    "debt_ratio": 72.42,
+    "debt_percentile_lowest": 83.73,
+    "roe": 10.19,
+    "roe_top_percentile": 26.28
+  },
+  "603296": {
+    "debt_ratio": 75.3,
+    "debt_percentile_lowest": 86.36,
+    "roe": 12.46,
+    "roe_top_percentile": 17.65
+  },
+  "002126": {
+    "debt_ratio": 62.57,
+    "debt_percentile_lowest": 72.22,
+    "roe": 9.85,
+    "roe_top_percentile": 28.04
+  },
+  "688072": {
+    "debt_ratio": 67.72,
+    "debt_percentile_lowest": 79.85,
+    "roe": 9.13,
+    "roe_top_percentile": 34.92
+  },
+  "002850": {
+    "debt_ratio": 40.73,
+    "debt_percentile_lowest": 36.05,
+    "roe": 9.33,
+    "roe_top_percentile": 32.92
+  },
+  "000960": {
+    "debt_ratio": 37.03,
+    "debt_percentile_lowest": 31.16,
+    "roe": 7.95,
+    "roe_top_percentile": 42.43
+  },
+  "688041": {
+    "debt_ratio": 24.12,
+    "debt_percentile_lowest": 16.52,
+    "roe": 8.96,
+    "roe_top_percentile": 35.67
+  },
+  "600498": {
+    "debt_ratio": 61.42,
+    "debt_percentile_lowest": 70.46,
+    "roe": 3.25,
+    "roe_top_percentile": 79.47
+  },
+  "688629": {
+    "debt_ratio": 54.43,
+    "debt_percentile_lowest": 60.08,
+    "roe": 13.25,
+    "roe_top_percentile": 16.15
+  },
+  "002025": {
+    "debt_ratio": 37.88,
+    "debt_percentile_lowest": 31.91,
+    "roe": 2.24,
+    "roe_top_percentile": 84.48
+  },
+  "300054": {
+    "debt_ratio": 41.11,
+    "debt_percentile_lowest": 36.67,
+    "roe": 10.45,
+    "roe_top_percentile": 24.28
+  },
+  "600549": {
+    "debt_ratio": 49.23,
+    "debt_percentile_lowest": 50.06,
+    "roe": 10.57,
+    "roe_top_percentile": 23.65
+  },
+  "300558": {
+    "debt_ratio": 38.97,
+    "debt_percentile_lowest": 33.42,
+    "roe": 5.42,
+    "roe_top_percentile": 63.2
+  },
+  "688012": {
+    "debt_ratio": 28.02,
+    "debt_percentile_lowest": 19.77,
+    "roe": 5.64,
+    "roe_top_percentile": 61.08
+  },
+  "000977": {
+    "debt_ratio": 80.42,
+    "debt_percentile_lowest": 92.12,
+    "roe": 7.04,
+    "roe_top_percentile": 51.06
+  },
+  "000938": {
+    "debt_ratio": 81.61,
+    "debt_percentile_lowest": 93.24,
+    "roe": 9.7,
+    "roe_top_percentile": 29.41
+  },
+  "301308": {
+    "debt_ratio": 58.93,
+    "debt_percentile_lowest": 65.83,
+    "roe": 9.47,
+    "roe_top_percentile": 31.29
+  },
+  "603256": {
+    "debt_ratio": 44.32,
+    "debt_percentile_lowest": 41.55,
+    "roe": 8.74,
+    "roe_top_percentile": 36.8
+  },
+  "300620": {
+    "debt_ratio": 41.03,
+    "debt_percentile_lowest": 36.55,
+    "roe": 5.55,
+    "roe_top_percentile": 61.83
+  },
+  "000988": {
+    "debt_ratio": 51.23,
+    "debt_percentile_lowest": 53.94,
+    "roe": 12.12,
+    "roe_top_percentile": 18.52
+  },
+  "300570": {
+    "debt_ratio": 20.15,
+    "debt_percentile_lowest": 12.39,
+    "roe": 15.68,
+    "roe_top_percentile": 9.39
+  },
+  "688387": {
+    "debt_ratio": 51.65,
+    "debt_percentile_lowest": 54.69,
+    "roe": -2.71,
+    "roe_top_percentile": 95.87
+  },
+  "002407": {
+    "debt_ratio": 55.38,
+    "debt_percentile_lowest": 61.83,
+    "roe": 0.94,
+    "roe_top_percentile": 89.36
+  },
+  "688692": {
+    "debt_ratio": 13.44,
+    "debt_percentile_lowest": 5.76,
+    "roe": 9.42,
+    "roe_top_percentile": 31.66
+  },
+  "002008": {
+    "debt_ratio": 50.71,
+    "debt_percentile_lowest": 52.82,
+    "roe": 5.09,
+    "roe_top_percentile": 66.08
+  },
+  "301526": {
+    "debt_ratio": 57.54,
+    "debt_percentile_lowest": 64.21,
+    "roe": 3.32,
+    "roe_top_percentile": 79.22
+  },
+  "605117": {
+    "debt_ratio": 56.51,
+    "debt_percentile_lowest": 63.58,
+    "roe": 25.15,
+    "roe_top_percentile": 1.88
+  },
+  "688037": {
+    "debt_ratio": 54.77,
+    "debt_percentile_lowest": 60.83,
+    "roe": -0.37,
+    "roe_top_percentile": 93.62
+  },
+  "688778": {
+    "debt_ratio": 45.86,
+    "debt_percentile_lowest": 44.43,
+    "roe": 6.13,
+    "roe_top_percentile": 57.2
+  },
+  "601567": {
+    "debt_ratio": 47.57,
+    "debt_percentile_lowest": 47.56,
+    "roe": 12.3,
+    "roe_top_percentile": 18.15
+  },
+  "603087": {
+    "debt_ratio": 7.09,
+    "debt_percentile_lowest": 0.75,
+    "roe": 7.25,
+    "roe_top_percentile": 48.31
+  },
+  "300373": {
+    "debt_ratio": 41.18,
+    "debt_percentile_lowest": 36.92,
+    "roe": 10.53,
+    "roe_top_percentile": 23.78
+  },
+  "002202": {
+    "debt_ratio": 73.11,
+    "debt_percentile_lowest": 84.61,
+    "roe": 6.3,
+    "roe_top_percentile": 56.07
+  },
+  "603986": {
+    "debt_ratio": 11.35,
+    "debt_percentile_lowest": 3.88,
+    "roe": 5.95,
+    "roe_top_percentile": 58.45
+  },
+  "300666": {
+    "debt_ratio": 53.42,
+    "debt_percentile_lowest": 57.57,
+    "roe": 8.24,
+    "roe_top_percentile": 39.67
+  },
+  "300207": {
+    "debt_ratio": 67.62,
+    "debt_percentile_lowest": 79.72,
+    "roe": 5.63,
+    "roe_top_percentile": 61.33
+  },
+  "300100": {
+    "debt_ratio": 54.58,
+    "debt_percentile_lowest": 60.33,
+    "roe": 13.07,
+    "roe_top_percentile": 16.27
+  },
+  "301606": {
+    "debt_ratio": 30.53,
+    "debt_percentile_lowest": 22.15,
+    "roe": 14.86,
+    "roe_top_percentile": 11.51
+  },
+  "601100": {
+    "debt_ratio": 18.55,
+    "debt_percentile_lowest": 11.14,
+    "roe": 12.24,
+    "roe_top_percentile": 18.27
+  },
+  "688122": {
+    "debt_ratio": 48.2,
+    "debt_percentile_lowest": 48.56,
+    "roe": 9.39,
+    "roe_top_percentile": 31.91
+  },
+  "002353": {
+    "debt_ratio": 39.51,
+    "debt_percentile_lowest": 34.67,
+    "roe": 8.16,
+    "roe_top_percentile": 40.3
+  },
+  "300037": {
+    "debt_ratio": 41.81,
+    "debt_percentile_lowest": 37.67,
+    "roe": 7.26,
+    "roe_top_percentile": 47.68
+  },
+  "002064": {
+    "debt_ratio": 26.78,
+    "debt_percentile_lowest": 18.9,
+    "roe": 5.42,
+    "roe_top_percentile": 63.2
+  },
+  "603979": {
+    "debt_ratio": 45.89,
+    "debt_percentile_lowest": 44.56,
+    "roe": 16.61,
+    "roe_top_percentile": 7.88
+  },
+  "301611": {
+    "debt_ratio": 29.75,
+    "debt_percentile_lowest": 21.15,
+    "roe": 14.16,
+    "roe_top_percentile": 13.77
+  },
+  "688385": {
+    "debt_ratio": 26.66,
+    "debt_percentile_lowest": 18.65,
+    "roe": 5.35,
+    "roe_top_percentile": 64.08
+  },
+  "600707": {
+    "debt_ratio": 40.86,
+    "debt_percentile_lowest": 36.3,
+    "roe": 1.74,
+    "roe_top_percentile": 86.73
+  },
+  "300432": {
+    "debt_ratio": 63.65,
+    "debt_percentile_lowest": 74.09,
+    "roe": 7.08,
+    "roe_top_percentile": 50.69
+  },
+  "688256": {
+    "debt_ratio": 10.12,
+    "debt_percentile_lowest": 2.75,
+    "roe": 14.19,
+    "roe_top_percentile": 13.27
+  },
+  "688322": {
+    "debt_ratio": 12.38,
+    "debt_percentile_lowest": 4.76,
+    "roe": 3.63,
+    "roe_top_percentile": 77.1
+  },
+  "002821": {
+    "debt_ratio": 12.35,
+    "debt_percentile_lowest": 4.63,
+    "roe": 4.61,
+    "roe_top_percentile": 69.34
+  },
+  "603019": {
+    "debt_ratio": 40.67,
+    "debt_percentile_lowest": 35.92,
+    "roe": 4.59,
+    "roe_top_percentile": 69.59
+  },
+  "688361": {
+    "debt_ratio": 51.02,
+    "debt_percentile_lowest": 53.32,
+    "roe": -0.58,
+    "roe_top_percentile": 93.99
+  },
+  "600105": {
+    "debt_ratio": 61.66,
+    "debt_percentile_lowest": 70.71,
+    "roe": 9.97,
+    "roe_top_percentile": 27.41
+  },
+  "300475": {
+    "debt_ratio": 63.27,
+    "debt_percentile_lowest": 73.59,
+    "roe": 10.62,
+    "roe_top_percentile": 23.53
+  },
+  "300142": {
+    "debt_ratio": 17.42,
+    "debt_percentile_lowest": 9.26,
+    "roe": 1.69,
+    "roe_top_percentile": 87.23
+  },
+  "600699": {
+    "debt_ratio": 69.22,
+    "debt_percentile_lowest": 81.35,
+    "roe": 7.82,
+    "roe_top_percentile": 42.93
+  },
+  "688027": {
+    "debt_ratio": 9.66,
+    "debt_percentile_lowest": 2.38,
+    "roe": -0.82,
+    "roe_top_percentile": 94.12
+  },
+  "300919": {
+    "debt_ratio": 61.31,
+    "debt_percentile_lowest": 70.21,
+    "roe": 5.48,
+    "roe_top_percentile": 62.45
+  },
+  "603650": {
+    "debt_ratio": 59.85,
+    "debt_percentile_lowest": 67.08,
+    "roe": 14.17,
+    "roe_top_percentile": 13.64
+  },
+  "300567": {
+    "debt_ratio": 55.38,
+    "debt_percentile_lowest": 61.83,
+    "roe": 2.65,
+    "roe_top_percentile": 82.6
+  },
+  "300450": {
+    "debt_ratio": 67.47,
+    "debt_percentile_lowest": 79.47,
+    "roe": 9.31,
+    "roe_top_percentile": 33.17
+  },
+  "300308": {
+    "debt_ratio": 29.47,
+    "debt_percentile_lowest": 20.78,
+    "roe": 27.03,
+    "roe_top_percentile": 1.25
+  },
+  "601118": {
+    "debt_ratio": 67.85,
+    "debt_percentile_lowest": 80.1,
+    "roe": -2.74,
+    "roe_top_percentile": 95.99
+  },
+  "002709": {
+    "debt_ratio": 45.94,
+    "debt_percentile_lowest": 44.93,
+    "roe": 3.16,
+    "roe_top_percentile": 79.85
+  },
+  "688008": {
+    "debt_ratio": 10.87,
+    "debt_percentile_lowest": 3.38,
+    "roe": 13.31,
+    "roe_top_percentile": 16.02
+  },
+  "300502": {
+    "debt_ratio": 31.99,
+    "debt_percentile_lowest": 23.9,
+    "roe": 43.56,
+    "roe_top_percentile": 0.38
+  },
+  "600176": {
+    "debt_ratio": 39.4,
+    "debt_percentile_lowest": 34.29,
+    "roe": 8.12,
+    "roe_top_percentile": 40.55
+  },
+  "002384": {
+    "debt_ratio": 58.82,
+    "debt_percentile_lowest": 65.71,
+    "roe": 5.74,
+    "roe_top_percentile": 60.45
+  },
+  "688313": {
+    "debt_ratio": 42.08,
+    "debt_percentile_lowest": 37.92,
+    "roe": 20.3,
+    "roe_top_percentile": 4.13
+  },
+  "688169": {
+    "debt_ratio": 28.67,
+    "debt_percentile_lowest": 20.53,
+    "roe": 7.54,
+    "roe_top_percentile": 44.43
+  },
+  "688521": {
+    "debt_ratio": 45.19,
+    "debt_percentile_lowest": 43.18,
+    "roe": -9.76,
+    "roe_top_percentile": 98.75
+  },
+  "603092": {
+    "debt_ratio": 58.77,
+    "debt_percentile_lowest": 65.58,
+    "roe": 17.87,
+    "roe_top_percentile": 6.76
+  },
+  "601127": {
+    "debt_ratio": 76.36,
+    "debt_percentile_lowest": 87.23,
+    "roe": 19.11,
+    "roe_top_percentile": 5.76
+  },
+  "300751": {
+    "debt_ratio": 63.92,
+    "debt_percentile_lowest": 74.84,
+    "roe": 8.44,
+    "roe_top_percentile": 38.8
+  },
+  "688349": {
+    "debt_ratio": 70.64,
+    "debt_percentile_lowest": 82.6,
+    "roe": 0.92,
+    "roe_top_percentile": 89.61
+  },
+  "601138": {
+    "debt_ratio": 63.82,
+    "debt_percentile_lowest": 74.34,
+    "roe": 13.92,
+    "roe_top_percentile": 14.02
+  },
+  "688676": {
+    "debt_ratio": 53.99,
+    "debt_percentile_lowest": 59.07,
+    "roe": 10.3,
+    "roe_top_percentile": 25.41
+  },
+  "300394": {
+    "debt_ratio": 16.45,
+    "debt_percentile_lowest": 8.51,
+    "roe": 30.04,
+    "roe_top_percentile": 1.0
+  },
+  "002430": {
+    "debt_ratio": 56.28,
+    "debt_percentile_lowest": 63.08,
+    "roe": 7.75,
+    "roe_top_percentile": 43.55
+  },
+  "002487": {
+    "debt_ratio": 43.42,
+    "debt_percentile_lowest": 39.55,
+    "roe": 11.02,
+    "roe_top_percentile": 22.03
+  },
+  "600737": {
+    "debt_ratio": 45.45,
+    "debt_percentile_lowest": 43.8,
+    "roe": 7.23,
+    "roe_top_percentile": 48.56
+  }
+}
