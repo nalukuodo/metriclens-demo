@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F2235">
+  <title>MetricLens · 三池驾驶舱</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/charts.js"></script>
+  <script defer src="/reader.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">跳至主要内容</a>
+  <header class="mast"><div class="bar">
+    <a href="#dashboard" class="brand" aria-label="MetricLens 首页">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#7FE1D1"/><path d="M6 23 12 11l5 9 6-13 5 5-10 16-6-9-3 7Z" fill="#0F2235"/></svg>
+      <b>MetricLens</b><small>v2</small>
+    </a>
+    <nav aria-label="主导航" id="nav">
+      <a href="#profile">性格测评</a><a href="#dashboard" aria-current="page">三池驾驶舱</a><a href="#stock">单股诊断</a>
+    </nav>
+    <span class="snapshot" title="2025-12-31 历史行情，公告为教学情景">演示快照</span>
+    <label class="global-profile">当前画像 <select id="profile-select" aria-label="当前画像"><option>载入中</option></select></label>
+  </div></header>
+  <main id="content" tabindex="-1"><div class="loading" role="status">正在读取本地行情…</div></main>
+  <footer><span><b>MetricLens</b>　个人投资者诊断工作台</span><span>历史行情与假设公告仅供研究演示，不构成投资建议。</span></footer>
+  <dialog id="pool-dialog" aria-labelledby="pool-title"></dialog>
+  <noscript>请启用 JavaScript 以使用本地诊断工作台。</noscript>
+</body>
+</html>
